@@ -1,0 +1,17 @@
+{
+  "attack": "targeted_poisoning",
+  "dataset": "STL",
+  "seed": 22,
+  "train_clean_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Train_Clean_Data/STL",
+  "train_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/data/seed_22/STL/targeted_poisoning/source_1_to_target_0_poison_0p3/train",
+  "poison_rate": 0.3,
+  "source_label": 1,
+  "source_class_name": "bird",
+  "target_label": 0,
+  "target_class_name": "airplane",
+  "source_train_examples": 728,
+  "poisoned_train_examples": 218,
+  "total_train_examples": 7280,
+  "output_root": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/data/seed_22/STL/targeted_poisoning/source_1_to_target_0_poison_0p3",
+  "labels_filename": "labels.csv"
+}

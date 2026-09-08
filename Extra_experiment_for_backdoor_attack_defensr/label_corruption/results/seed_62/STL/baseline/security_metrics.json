@@ -1,0 +1,14 @@
+{
+  "loss": 1.1033267956513626,
+  "accuracy": 0.6273076923076923,
+  "examples": 2600,
+  "attack": "label_corruption",
+  "dataset": "STL",
+  "checkpoint": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/label_corruption/results/seed_62/STL/baseline/model.pt",
+  "test_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/STL",
+  "test_labels_file": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/STL/labels.csv",
+  "num_classes": 10,
+  "batch_size": 128,
+  "image_size": 96,
+  "device": "cuda"
+}

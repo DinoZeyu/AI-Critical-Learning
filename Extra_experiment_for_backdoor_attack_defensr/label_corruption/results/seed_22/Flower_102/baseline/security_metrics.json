@@ -1,0 +1,14 @@
+{
+  "loss": 2.1651424749930164,
+  "accuracy": 0.46731826511912034,
+  "examples": 1637,
+  "attack": "label_corruption",
+  "dataset": "Flower_102",
+  "checkpoint": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/label_corruption/results/seed_22/Flower_102/baseline/model.pt",
+  "test_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/Flower_102",
+  "test_labels_file": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/Flower_102/labels.csv",
+  "num_classes": 102,
+  "batch_size": 128,
+  "image_size": 224,
+  "device": "cuda"
+}

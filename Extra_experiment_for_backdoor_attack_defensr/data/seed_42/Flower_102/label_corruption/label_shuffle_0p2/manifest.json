@@ -1,0 +1,12 @@
+{
+  "attack": "label_corruption",
+  "dataset": "Flower_102",
+  "seed": 42,
+  "train_clean_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Train_Clean_Data/Flower_102",
+  "train_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/data/seed_42/Flower_102/label_corruption/label_shuffle_0p2/train",
+  "poison_rate": 0.2,
+  "poisoned_train_examples": 1070,
+  "total_train_examples": 5348,
+  "output_root": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/data/seed_42/Flower_102/label_corruption/label_shuffle_0p2",
+  "labels_filename": "labels.csv"
+}

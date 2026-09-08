@@ -1,0 +1,20 @@
+{
+  "loss": 0.9975663960897005,
+  "accuracy": 0.6646153846153846,
+  "examples": 2600,
+  "attack": "targeted_poisoning",
+  "source_label": 1,
+  "target_label": 0,
+  "source_to_target_count": 43,
+  "source_test_examples": 260,
+  "source_to_target_rate": 0.16538461538461538,
+  "source_class_accuracy": 0.36923076923076925,
+  "dataset": "STL",
+  "checkpoint": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/targeted_poisoning/results/seed_22/STL/baseline/model.pt",
+  "test_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/STL",
+  "test_labels_file": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/STL/labels.csv",
+  "num_classes": 10,
+  "batch_size": 128,
+  "image_size": 96,
+  "device": "cuda"
+}

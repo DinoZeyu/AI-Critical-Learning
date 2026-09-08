@@ -1,0 +1,20 @@
+{
+  "loss": 1.5153273437980042,
+  "accuracy": 0.6059865607819181,
+  "examples": 1637,
+  "attack": "targeted_poisoning",
+  "source_label": 1,
+  "target_label": 0,
+  "source_to_target_count": 1,
+  "source_test_examples": 12,
+  "source_to_target_rate": 0.08333333333333333,
+  "source_class_accuracy": 0.8333333333333334,
+  "dataset": "Flower_102",
+  "checkpoint": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Extra_experiment_for_backdoor_attack_defensr/targeted_poisoning/results/seed_22/Flower_102/gcl/model.pt",
+  "test_dir": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/Flower_102",
+  "test_labels_file": "/users/zeyuhan/charlie_codebase/AI-Critical-Learning/Image_Data/Test_Clean_Data/Flower_102/labels.csv",
+  "num_classes": 102,
+  "batch_size": 128,
+  "image_size": 224,
+  "device": "cuda"
+}

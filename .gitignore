@@ -99,6 +99,16 @@ env_superpod.sh
 /seed_*/.noise_baseline_raw/
 /seed_*/.supplemental_ablation_raw/
 
+# Extra data-poisoning experiments: keep code/docs/labels/metrics lightweight.
+/Extra_experiment_for_backdoor_attack_defensr/data/**/images/
+/Extra_experiment_for_backdoor_attack_defensr/**/.raw/
+/Extra_experiment_for_backdoor_attack_defensr/**/*.png
+/Extra_experiment_for_backdoor_attack_defensr/**/*.jpg
+/Extra_experiment_for_backdoor_attack_defensr/**/*.jpeg
+/Extra_experiment_for_backdoor_attack_defensr/**/*.webp
+/Extra_experiment_for_backdoor_attack_defensr/**/*.bmp
+/Extra_experiment_for_backdoor_attack_defensr/**/*.gif
+
 # Local compiled/view-only paper artifact
 /main.pdf
 

@@ -77,6 +77,8 @@ seed_22/, seed_42/, seed_62/ per-seed data, models, metrics, and docs
 docs/                       multi-seed result summaries and CSV tables
 Visualization/              figure-generation code and output figures
 scripts/seeded_runs/        seed orchestration scripts
+Extra_experiment_for_backdoor_attack_defensr/
+                            extra data-poisoning experiments
 ```
 
 Generated noisy image pixels, model checkpoints, logs, and raw staging folders
@@ -105,6 +107,27 @@ bash scripts/seeded_runs/run_seed_experiments.sh 62 "noise-baselines ggcl supple
 
 Existing completed outputs are skipped by default. Use `REPLACE_EXISTING=1`
 only when intentionally replacing a finished canonical result.
+
+### Extra Data-Poisoning Experiments
+
+Additional experiments for the follow-up poisoning direction live in
+`Extra_experiment_for_backdoor_attack_defensr/`. The default extra run evaluates
+`label_corruption` and `targeted_poisoning` for baseline vs. GCL across the
+configured seeds and datasets:
+
+```bash
+bash scripts/seeded_runs/run_extra_poisoning_experiments.sh
+```
+
+Backdoor can still be run explicitly as a boundary check:
+
+```bash
+SEEDS=22 DATASETS=STL ATTACKS=backdoor_attack \
+  bash scripts/seeded_runs/run_extra_poisoning_experiments.sh
+```
+
+The paired comparison table is written to
+`Extra_experiment_for_backdoor_attack_defensr/summary/poisoning_baseline_vs_gcl.csv`.
 
 ## Results
 
