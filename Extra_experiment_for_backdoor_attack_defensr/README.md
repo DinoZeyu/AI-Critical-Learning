@@ -18,6 +18,10 @@ Extra_experiment_for_backdoor_attack_defensr/
     results/seed_<seed>/<dataset>/{baseline,gcl}/
   targeted_poisoning/
     results/seed_<seed>/<dataset>/{baseline,gcl}/
+  semantic_trigger_poisoning/
+    data/
+    results/seed_<seed>/<dataset>/{baseline,gcl}/
+    summary/
   summary/
     poisoning_baseline_vs_gcl.csv
     poisoning_baseline_vs_gcl.md
@@ -37,6 +41,10 @@ Extra_experiment_for_backdoor_attack_defensr/
 - `targeted_poisoning`: flips a fraction of one source class to one target class
   without adding a trigger. Evaluation reports the source-to-target prediction
   rate on clean source-class test images.
+- `semantic_trigger_poisoning`: selects the source-class samples that are most
+  target-like in frozen gold-evaluator feature space and flips only those labels
+  to the target. This treats a natural semantic subset as the trigger condition,
+  without adding a color or patch to the image.
 
 ## Current Evidence
 
@@ -92,7 +100,15 @@ SEEDS=22 DATASETS="STL Flower_102" ATTACKS="label_corruption targeted_poisoning"
   bash scripts/seeded_runs/run_extra_poisoning_experiments.sh
 ```
 
+Run the semantic-trigger experiment separately:
+
+```bash
+bash scripts/seeded_runs/run_semantic_trigger_poisoning_experiments.sh
+```
+
 Defaults mirror the paper pipeline: 20 epochs, clean gold validation selection,
 baseline vs. GCL, and existing per-seed gold evaluators under `seed_<seed>/`.
-Generated images, raw staging folders, and model checkpoints are local artifacts.
-The paired baseline-vs-GCL comparison is written to `summary/`.
+The semantic-trigger script defaults to `DEVICE=cuda` and `GPU_IDS="0 1"` so
+independent seed/dataset jobs run on both GPUs. Generated images, raw staging
+folders, and model checkpoints are local artifacts. The paired baseline-vs-GCL
+comparison is written to `summary/`.

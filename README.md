@@ -129,6 +129,17 @@ SEEDS=22 DATASETS=STL ATTACKS=backdoor_attack \
 The paired comparison table is written to
 `Extra_experiment_for_backdoor_attack_defensr/summary/poisoning_baseline_vs_gcl.csv`.
 
+The semantic-trigger variant is kept as a separate experiment because it treats
+a natural source-class semantic subset as the trigger condition. It defaults to
+CUDA and schedules independent seed/dataset jobs across `GPU_IDS="0 1"`:
+
+```bash
+bash scripts/seeded_runs/run_semantic_trigger_poisoning_experiments.sh
+```
+
+Its paired comparison table is written to
+`Extra_experiment_for_backdoor_attack_defensr/semantic_trigger_poisoning/summary/semantic_trigger_baseline_vs_gcl.csv`.
+
 ## Results
 
 Main multi-seed summaries:
