@@ -1,0 +1,11 @@
+label,class_name,annotated_count,target_gold_count,min_gold_per_class,above_threshold_count,fill_target_shortfall,fallback_quality_threshold,target_fallback_selected_count,fallback_selected_count,selected_count,shortfall_count,minimum_shortfall_count,quality_threshold
+0,airplane,1040,312,0,925,True,0.85,0,0,312,0,0,0.90
+1,bird,1040,312,0,842,True,0.85,0,0,312,0,0,0.90
+2,car,1040,312,0,852,True,0.85,0,0,312,0,0,0.90
+3,cat,1040,312,0,314,True,0.85,0,0,312,0,0,0.90
+4,deer,1040,312,0,721,True,0.85,0,0,312,0,0,0.90
+5,dog,1040,312,0,813,True,0.85,0,0,312,0,0,0.90
+6,horse,1040,312,0,795,True,0.85,0,0,312,0,0,0.90
+7,monkey,1040,312,0,757,True,0.85,0,0,312,0,0,0.90
+8,ship,1040,312,0,965,True,0.85,0,0,312,0,0,0.90
+9,truck,1040,312,0,648,True,0.85,0,0,312,0,0,0.90

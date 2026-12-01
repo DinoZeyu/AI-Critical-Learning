@@ -175,6 +175,29 @@ setting a single `(beta, lambda_gold)` is evaluated across all three seeds
 > 63.62 / 284.8%). These are provided for analysis only and are **not** the
 > numbers reported in the paper.
 
+### Erratum: gold-set selection
+
+The paper describes the gold set as at most 20% of each class with an LLM
+reliability score (`data_reliance`) of at least 0.93. Those values are only the
+default arguments of `scripts/Data_Prepration/LLM_Select_Gold.py`. The gold sets
+used in all experiments were selected as follows:
+
+- **STL-10:** the top 30% of each class by score (312 per class, 3,120 in
+  total). Every selected image scores at least 0.90.
+- **Flower-102:** the highest-scoring images with a score of at least 0.90, up
+  to about 20% of each class, with at least 5 images per class (1,204 in
+  total). In 10 classes fewer than 5 images reached 0.90, so their remaining
+  slots were filled with the class's highest-scoring images (43 images, scores
+  0.10–0.88).
+
+The reported results are not affected: every experiment used exactly these gold
+sets, and Table I reports their actual sizes. The gold image lists and all LLM
+scores are in [`docs/gold_selection/`](docs/gold_selection/).
+[`docs/gold_data_annotation_and_selection.md`](docs/gold_data_annotation_and_selection.md)
+gives the exact commands, and
+`scripts/Data_Prepration/verify_gold_selection.py` reproduces both gold sets
+from the published scores.
+
 
 ## Figures
 

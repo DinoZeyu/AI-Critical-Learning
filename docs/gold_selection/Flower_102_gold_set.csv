@@ -1,0 +1,1205 @@
+index,image_filename,label,class_name,source_split,source_index,source_filename,data_reliance,alternative_class,selected_by
+1246,train_01246.jpg,0,pink primrose,val,8,image_06738.jpg,0.95,,score_threshold
+3325,train_03325.jpg,0,pink primrose,train,9,image_06762.jpg,0.95,,score_threshold
+3786,train_03786.jpg,0,pink primrose,test,3,image_06742.jpg,0.95,,score_threshold
+5816,train_05816.jpg,0,pink primrose,val,6,image_06761.jpg,0.95,,score_threshold
+2116,train_02116.jpg,0,pink primrose,test,7,image_06748.jpg,0.94,,score_threshold
+3826,train_03826.jpg,0,pink primrose,train,0,image_06765.jpg,0.94,,score_threshold
+5572,train_05572.jpg,1,hard-leaved pocket orchid,test,41,image_05119.jpg,0.92,,score_threshold
+126,train_00126.jpg,1,hard-leaved pocket orchid,train,13,image_05115.jpg,0.90,,score_threshold
+184,train_00184.jpg,1,hard-leaved pocket orchid,train,14,image_05091.jpg,0.90,,score_threshold
+391,train_00391.jpg,1,hard-leaved pocket orchid,val,18,image_05132.jpg,0.90,,score_threshold
+568,train_00568.jpg,1,hard-leaved pocket orchid,test,23,image_05090.jpg,0.90,,score_threshold
+708,train_00708.jpg,1,hard-leaved pocket orchid,test,50,image_05131.jpg,0.90,,score_threshold
+773,train_00773.jpg,1,hard-leaved pocket orchid,train,10,image_05145.jpg,0.90,,score_threshold
+840,train_00840.jpg,1,hard-leaved pocket orchid,test,42,image_05121.jpg,0.90,,score_threshold
+1783,train_01783.jpg,1,hard-leaved pocket orchid,test,39,image_05113.jpg,0.90,,score_threshold
+2103,train_02103.jpg,1,hard-leaved pocket orchid,val,17,image_05116.jpg,0.90,,score_threshold
+2236,train_02236.jpg,2,canterbury bells,test,77,image_06648.jpg,0.94,,score_threshold
+541,train_00541.jpg,2,canterbury bells,test,74,image_06637.jpg,0.92,,score_threshold
+1483,train_01483.jpg,2,canterbury bells,train,20,image_06634.jpg,0.92,,score_threshold
+3244,train_03244.jpg,2,canterbury bells,test,67,image_06625.jpg,0.92,,score_threshold
+4250,train_04250.jpg,2,canterbury bells,val,24,image_06612.jpg,0.92,,score_threshold
+4275,train_04275.jpg,2,canterbury bells,val,29,image_06631.jpg,0.92,,score_threshold
+3838,train_03838.jpg,3,sweet pea,test,80,image_05629.jpg,0.95,,score_threshold
+1142,train_01142.jpg,3,sweet pea,test,107,image_05673.jpg,0.94,,score_threshold
+2245,train_02245.jpg,3,sweet pea,train,39,image_05670.jpg,0.94,,score_threshold
+3299,train_03299.jpg,3,sweet pea,val,36,image_05672.jpg,0.94,,score_threshold
+5295,train_05295.jpg,3,sweet pea,val,31,image_05658.jpg,0.94,,score_threshold
+5755,train_05755.jpg,3,sweet pea,test,109,image_05676.jpg,0.94,,score_threshold
+6435,train_06435.jpg,3,sweet pea,train,34,image_05636.jpg,0.94,,score_threshold
+180,train_00180.jpg,3,sweet pea,test,98,image_05657.jpg,0.92,,score_threshold
+1125,train_01125.jpg,3,sweet pea,test,82,image_05631.jpg,0.92,,score_threshold
+4566,train_04566.jpg,4,english marigold,train,45,image_05167.jpg,0.94,,score_threshold
+275,train_00275.jpg,4,english marigold,train,46,image_05164.jpg,0.92,,score_threshold
+4,train_00004.jpg,4,english marigold,test,143,image_05188.jpg,0.90,,score_threshold
+135,train_00135.jpg,4,english marigold,train,41,image_05191.jpg,0.90,,score_threshold
+937,train_00937.jpg,4,english marigold,test,127,image_05158.jpg,0.90,,score_threshold
+1236,train_01236.jpg,4,english marigold,test,146,image_05193.jpg,0.90,,score_threshold
+1266,train_01266.jpg,4,english marigold,train,40,image_05194.jpg,0.90,,score_threshold
+1294,train_01294.jpg,4,english marigold,val,48,image_05192.jpg,0.90,,score_threshold
+1351,train_01351.jpg,4,english marigold,val,40,image_05211.jpg,0.90,,score_threshold
+1472,train_01472.jpg,4,english marigold,test,133,image_05171.jpg,0.90,,score_threshold
+3497,train_03497.jpg,5,tiger lily,test,166,image_07172.jpg,0.95,,score_threshold
+45,train_00045.jpg,5,tiger lily,test,185,image_08110.jpg,0.94,,score_threshold
+1136,train_01136.jpg,5,tiger lily,test,164,image_07168.jpg,0.94,,score_threshold
+1611,train_01611.jpg,5,tiger lily,val,58,image_07184.jpg,0.94,,score_threshold
+2420,train_02420.jpg,5,tiger lily,val,54,image_07196.jpg,0.94,,score_threshold
+2959,train_02959.jpg,5,tiger lily,train,52,image_08109.jpg,0.94,,score_threshold
+3458,train_03458.jpg,5,tiger lily,train,59,image_07195.jpg,0.94,,score_threshold
+291,train_00291.jpg,6,moon orchid,test,197,image_07217.jpg,0.90,,score_threshold
+357,train_00357.jpg,6,moon orchid,test,194,image_07209.jpg,0.90,,score_threshold
+856,train_00856.jpg,6,moon orchid,train,65,image_08103.jpg,0.90,,score_threshold
+918,train_00918.jpg,6,moon orchid,val,65,image_07224.jpg,0.90,,score_threshold
+1112,train_01112.jpg,6,moon orchid,val,69,image_07210.jpg,0.90,,score_threshold
+1146,train_01146.jpg,6,moon orchid,test,190,image_07205.jpg,0.90,,score_threshold
+2427,train_02427.jpg,7,bird of paradise,train,73,image_03356.jpg,1.00,,score_threshold
+3846,train_03846.jpg,7,bird of paradise,test,249,image_03342.jpg,1.00,,score_threshold
+4485,train_04485.jpg,7,bird of paradise,test,267,image_03365.jpg,1.00,,score_threshold
+5627,train_05627.jpg,7,bird of paradise,test,247,image_03340.jpg,1.00,,score_threshold
+344,train_00344.jpg,7,bird of paradise,test,243,image_03332.jpg,0.95,,score_threshold
+521,train_00521.jpg,7,bird of paradise,test,268,image_03366.jpg,0.95,,score_threshold
+934,train_00934.jpg,7,bird of paradise,test,226,image_03311.jpg,0.95,,score_threshold
+1293,train_01293.jpg,7,bird of paradise,val,75,image_03306.jpg,0.95,,score_threshold
+1474,train_01474.jpg,7,bird of paradise,test,220,image_03303.jpg,0.95,,score_threshold
+1592,train_01592.jpg,7,bird of paradise,test,259,image_03354.jpg,0.95,,score_threshold
+2035,train_02035.jpg,7,bird of paradise,test,215,image_03293.jpg,0.95,,score_threshold
+2229,train_02229.jpg,7,bird of paradise,test,239,image_03328.jpg,0.95,,score_threshold
+2476,train_02476.jpg,7,bird of paradise,test,235,image_03323.jpg,0.95,,score_threshold
+2591,train_02591.jpg,7,bird of paradise,train,72,image_03360.jpg,0.95,,score_threshold
+2438,train_02438.jpg,8,monkshood,test,281,image_06412.jpg,0.94,,score_threshold
+3429,train_03429.jpg,8,monkshood,train,80,image_06415.jpg,0.94,,score_threshold
+5570,train_05570.jpg,8,monkshood,train,85,image_06398.jpg,0.94,,score_threshold
+66,train_00066.jpg,8,monkshood,test,278,image_06407.jpg,0.92,,score_threshold
+461,train_00461.jpg,8,monkshood,test,285,image_06418.jpg,0.92,,score_threshold
+562,train_00562.jpg,8,monkshood,train,88,image_06420.jpg,0.92,,score_threshold
+653,train_00653.jpg,8,monkshood,test,273,image_06397.jpg,0.92,,score_threshold
+6497,train_06497.jpg,9,globe thistle,val,90,image_08093.jpg,0.95,,score_threshold
+201,train_00201.jpg,9,globe thistle,test,317,image_07119.jpg,0.94,,score_threshold
+3462,train_03462.jpg,9,globe thistle,val,99,image_08090.jpg,0.94,,score_threshold
+5274,train_05274.jpg,9,globe thistle,test,314,image_07115.jpg,0.94,,score_threshold
+994,train_00994.jpg,9,globe thistle,test,312,image_07110.jpg,0.92,,score_threshold
+1975,train_01975.jpg,9,globe thistle,train,98,image_07098.jpg,0.92,,score_threshold
+2142,train_02142.jpg,9,globe thistle,test,305,image_07100.jpg,0.92,,score_threshold
+2190,train_02190.jpg,10,snapdragon,test,341,image_03121.jpg,0.95,,score_threshold
+6119,train_06119.jpg,10,snapdragon,test,377,image_03163.jpg,0.95,,score_threshold
+1234,train_01234.jpg,10,snapdragon,test,346,image_03126.jpg,0.94,,score_threshold
+1478,train_01478.jpg,10,snapdragon,test,360,image_03143.jpg,0.94,,score_threshold
+2415,train_02415.jpg,10,snapdragon,test,356,image_03138.jpg,0.94,,score_threshold
+2614,train_02614.jpg,10,snapdragon,test,381,image_03173.jpg,0.94,,score_threshold
+2969,train_02969.jpg,10,snapdragon,val,101,image_03172.jpg,0.94,,score_threshold
+3042,train_03042.jpg,10,snapdragon,test,347,image_03127.jpg,0.94,,score_threshold
+332,train_00332.jpg,10,snapdragon,test,348,image_03129.jpg,0.92,,score_threshold
+418,train_00418.jpg,10,snapdragon,train,106,image_03150.jpg,0.92,,score_threshold
+639,train_00639.jpg,10,snapdragon,test,375,image_03161.jpg,0.92,,score_threshold
+1138,train_01138.jpg,10,snapdragon,val,109,image_03116.jpg,0.92,,score_threshold
+1843,train_01843.jpg,10,snapdragon,val,105,image_03156.jpg,0.92,,score_threshold
+1863,train_01863.jpg,10,snapdragon,test,335,image_03111.jpg,0.92,,score_threshold
+1885,train_01885.jpg,11,colt's foot,test,414,image_04022.jpg,0.94,,score_threshold
+3668,train_03668.jpg,11,colt's foot,test,421,image_04031.jpg,0.94,,score_threshold
+97,train_00097.jpg,11,colt's foot,test,419,image_04028.jpg,0.90,,score_threshold
+146,train_00146.jpg,11,colt's foot,test,422,image_04034.jpg,0.90,,score_threshold
+260,train_00260.jpg,11,colt's foot,test,427,image_04042.jpg,0.90,,score_threshold
+319,train_00319.jpg,11,colt's foot,train,113,image_04066.jpg,0.90,,score_threshold
+384,train_00384.jpg,11,colt's foot,val,118,image_04073.jpg,0.90,,score_threshold
+487,train_00487.jpg,11,colt's foot,test,440,image_04060.jpg,0.90,,score_threshold
+778,train_00778.jpg,11,colt's foot,test,449,image_04071.jpg,0.90,,score_threshold
+893,train_00893.jpg,11,colt's foot,test,416,image_04024.jpg,0.90,,score_threshold
+898,train_00898.jpg,11,colt's foot,test,429,image_04044.jpg,0.90,,score_threshold
+1012,train_01012.jpg,11,colt's foot,val,116,image_04075.jpg,0.90,,score_threshold
+1053,train_01053.jpg,11,colt's foot,test,412,image_04018.jpg,0.90,,score_threshold
+1356,train_01356.jpg,11,colt's foot,test,428,image_04043.jpg,0.90,,score_threshold
+1529,train_01529.jpg,12,king protea,train,127,image_05787.jpg,1.00,,score_threshold
+2501,train_02501.jpg,12,king protea,test,484,image_05792.jpg,1.00,,score_threshold
+4372,train_04372.jpg,12,king protea,test,473,image_05769.jpg,1.00,,score_threshold
+21,train_00021.jpg,12,king protea,test,459,image_05748.jpg,0.95,,score_threshold
+284,train_00284.jpg,12,king protea,val,120,image_05791.jpg,0.95,,score_threshold
+640,train_00640.jpg,12,king protea,val,126,image_05774.jpg,0.95,,score_threshold
+950,train_00950.jpg,12,king protea,train,125,image_05753.jpg,0.95,,score_threshold
+1106,train_01106.jpg,12,king protea,test,480,image_05781.jpg,0.95,,score_threshold
+4732,train_04732.jpg,13,spear thistle,train,133,image_06066.jpg,0.95,,score_threshold
+6063,train_06063.jpg,13,spear thistle,val,138,image_06060.jpg,0.94,,score_threshold
+613,train_00613.jpg,13,spear thistle,test,496,image_06074.jpg,0.92,,score_threshold
+996,train_00996.jpg,13,spear thistle,val,139,image_06057.jpg,0.92,,score_threshold
+1942,train_01942.jpg,13,spear thistle,val,132,image_06059.jpg,0.92,,score_threshold
+2479,train_02479.jpg,13,spear thistle,test,493,image_06069.jpg,0.92,,score_threshold
+2562,train_02562.jpg,13,spear thistle,train,131,image_06061.jpg,0.92,,score_threshold
+2583,train_02583.jpg,13,spear thistle,val,133,image_06065.jpg,0.92,,score_threshold
+1760,train_01760.jpg,14,yellow iris,test,525,image_06366.jpg,0.95,,score_threshold
+5101,train_05101.jpg,14,yellow iris,test,519,image_06358.jpg,0.95,,score_threshold
+2440,train_02440.jpg,14,yellow iris,test,533,image_06377.jpg,0.94,,score_threshold
+4005,train_04005.jpg,14,yellow iris,test,518,image_06355.jpg,0.94,,score_threshold
+4154,train_04154.jpg,14,yellow iris,val,149,image_06359.jpg,0.94,,score_threshold
+5440,train_05440.jpg,14,yellow iris,train,141,image_06368.jpg,0.94,,score_threshold
+5463,train_05463.jpg,14,yellow iris,test,530,image_06372.jpg,0.94,,score_threshold
+5844,train_05844.jpg,14,yellow iris,test,539,image_06389.jpg,0.94,,score_threshold
+3847,train_03847.jpg,15,globe-flower,train,152,image_06690.jpg,0.92,,score_threshold
+52,train_00052.jpg,15,globe-flower,test,547,image_06658.jpg,0.90,,score_threshold
+187,train_00187.jpg,15,globe-flower,test,543,image_06654.jpg,0.90,,score_threshold
+289,train_00289.jpg,15,globe-flower,train,159,image_06667.jpg,0.90,,score_threshold
+665,train_00665.jpg,15,globe-flower,train,155,image_06689.jpg,0.90,,score_threshold
+1043,train_01043.jpg,15,globe-flower,test,545,image_06656.jpg,0.90,,score_threshold
+1415,train_01415.jpg,15,globe-flower,test,553,image_06670.jpg,0.90,,score_threshold
+694,train_00694.jpg,16,purple coneflower,train,175,image_03860.jpg,0.95,,score_threshold
+866,train_00866.jpg,16,purple coneflower,test,609,image_03863.jpg,0.95,,score_threshold
+1152,train_01152.jpg,16,purple coneflower,test,638,image_03900.jpg,0.95,,score_threshold
+2087,train_02087.jpg,16,purple coneflower,val,172,image_03852.jpg,0.95,,score_threshold
+2684,train_02684.jpg,16,purple coneflower,train,171,image_03864.jpg,0.95,,score_threshold
+3880,train_03880.jpg,16,purple coneflower,test,645,image_03909.jpg,0.95,,score_threshold
+4226,train_04226.jpg,16,purple coneflower,test,589,image_03834.jpg,0.95,,score_threshold
+6485,train_06485.jpg,16,purple coneflower,test,611,image_03866.jpg,0.95,,score_threshold
+93,train_00093.jpg,16,purple coneflower,test,639,image_03901.jpg,0.94,,score_threshold
+95,train_00095.jpg,16,purple coneflower,test,608,image_03862.jpg,0.94,,score_threshold
+1346,train_01346.jpg,16,purple coneflower,val,177,image_03851.jpg,0.94,,score_threshold
+1467,train_01467.jpg,16,purple coneflower,test,631,image_03893.jpg,0.94,,score_threshold
+2149,train_02149.jpg,16,purple coneflower,test,643,image_03906.jpg,0.94,,score_threshold
+2400,train_02400.jpg,16,purple coneflower,test,599,image_03847.jpg,0.94,,score_threshold
+1128,train_01128.jpg,17,peruvian lily,test,705,image_04320.jpg,0.95,,score_threshold
+4309,train_04309.jpg,17,peruvian lily,test,702,image_04317.jpg,0.95,,score_threshold
+439,train_00439.jpg,17,peruvian lily,test,700,image_04315.jpg,0.94,,score_threshold
+455,train_00455.jpg,17,peruvian lily,val,189,image_04312.jpg,0.94,,score_threshold
+536,train_00536.jpg,17,peruvian lily,test,665,image_04269.jpg,0.94,,score_threshold
+999,train_00999.jpg,17,peruvian lily,test,696,image_04310.jpg,0.94,,score_threshold
+1278,train_01278.jpg,17,peruvian lily,train,186,image_04252.jpg,0.94,,score_threshold
+4707,train_04707.jpg,17,peruvian lily,test,673,image_04277.jpg,0.94,,score_threshold
+6080,train_06080.jpg,17,peruvian lily,val,188,image_04256.jpg,0.94,,score_threshold
+6206,train_06206.jpg,17,peruvian lily,test,693,image_04307.jpg,0.94,,score_threshold
+6379,train_06379.jpg,17,peruvian lily,train,184,image_04284.jpg,0.94,,score_threshold
+6471,train_06471.jpg,17,peruvian lily,val,182,image_04261.jpg,0.94,,score_threshold
+143,train_00143.jpg,17,peruvian lily,test,667,image_04271.jpg,0.92,,score_threshold
+2844,train_02844.jpg,18,balloon flower,test,727,image_06173.jpg,0.95,,score_threshold
+3867,train_03867.jpg,18,balloon flower,test,723,image_06167.jpg,0.95,,score_threshold
+830,train_00830.jpg,18,balloon flower,test,716,image_06158.jpg,0.94,,score_threshold
+2221,train_02221.jpg,18,balloon flower,test,726,image_06172.jpg,0.94,,score_threshold
+2247,train_02247.jpg,18,balloon flower,test,735,image_06193.jpg,0.94,,score_threshold
+2777,train_02777.jpg,18,balloon flower,train,193,image_06179.jpg,0.94,,score_threshold
+3358,train_03358.jpg,18,balloon flower,test,710,image_06149.jpg,0.94,,score_threshold
+4379,train_04379.jpg,18,balloon flower,test,733,image_06187.jpg,0.94,,score_threshold
+27,train_00027.jpg,19,giant white arum lily,train,205,image_04919.jpg,0.90,,score_threshold
+47,train_00047.jpg,19,giant white arum lily,test,769,image_04942.jpg,0.90,,score_threshold
+89,train_00089.jpg,19,giant white arum lily,val,200,image_04944.jpg,0.90,,score_threshold
+208,train_00208.jpg,19,giant white arum lily,val,209,image_04927.jpg,0.90,,score_threshold
+874,train_00874.jpg,19,giant white arum lily,train,209,image_04916.jpg,0.90,,score_threshold
+888,train_00888.jpg,19,giant white arum lily,test,747,image_04908.jpg,0.90,,score_threshold
+930,train_00930.jpg,19,giant white arum lily,train,200,image_04935.jpg,0.90,,score_threshold
+995,train_00995.jpg,19,giant white arum lily,test,753,image_04917.jpg,0.90,,score_threshold
+1008,train_01008.jpg,19,giant white arum lily,test,755,image_04920.jpg,0.90,,score_threshold
+1506,train_01506.jpg,20,fire lily,test,569,image_06787.jpg,0.95,,score_threshold
+1614,train_01614.jpg,20,fire lily,train,165,image_06788.jpg,0.95,,score_threshold
+1788,train_01788.jpg,20,fire lily,val,168,image_06780.jpg,0.95,,score_threshold
+4952,train_04952.jpg,20,fire lily,test,579,image_06786.jpg,0.95,,score_threshold
+6441,train_06441.jpg,20,fire lily,val,165,image_06809.jpg,0.95,,score_threshold
+1848,train_01848.jpg,20,fire lily,train,169,image_06799.jpg,0.94,,score_threshold
+280,train_00280.jpg,21,pincushion flower,test,785,image_05356.jpg,0.90,,score_threshold
+600,train_00600.jpg,21,pincushion flower,test,787,image_05358.jpg,0.90,,score_threshold
+767,train_00767.jpg,21,pincushion flower,test,780,image_05349.jpg,0.90,,score_threshold
+806,train_00806.jpg,21,pincushion flower,test,808,image_05391.jpg,0.90,,score_threshold
+854,train_00854.jpg,21,pincushion flower,test,775,image_05340.jpg,0.90,,score_threshold
+1007,train_01007.jpg,21,pincushion flower,train,216,image_05344.jpg,0.90,,score_threshold
+1305,train_01305.jpg,21,pincushion flower,train,215,image_05379.jpg,0.90,,score_threshold
+1347,train_01347.jpg,21,pincushion flower,test,807,image_05390.jpg,0.90,,score_threshold
+1655,train_01655.jpg,21,pincushion flower,val,213,image_05346.jpg,0.90,,score_threshold
+5487,train_05487.jpg,22,fritillary,test,814,image_03369.jpg,0.92,,score_threshold
+31,train_00031.jpg,22,fritillary,test,822,image_03379.jpg,0.90,,score_threshold
+32,train_00032.jpg,22,fritillary,test,862,image_03429.jpg,0.90,,score_threshold
+166,train_00166.jpg,22,fritillary,test,839,image_03400.jpg,0.90,,score_threshold
+178,train_00178.jpg,22,fritillary,test,882,image_03457.jpg,0.90,,score_threshold
+322,train_00322.jpg,22,fritillary,test,845,image_03409.jpg,0.90,,score_threshold
+457,train_00457.jpg,22,fritillary,test,870,image_03437.jpg,0.90,,score_threshold
+485,train_00485.jpg,22,fritillary,test,869,image_03436.jpg,0.90,,score_threshold
+744,train_00744.jpg,22,fritillary,test,857,image_03422.jpg,0.90,,score_threshold
+848,train_00848.jpg,22,fritillary,train,222,image_03442.jpg,0.90,,score_threshold
+1149,train_01149.jpg,22,fritillary,train,228,image_03404.jpg,0.90,,score_threshold
+1172,train_01172.jpg,22,fritillary,test,872,image_03439.jpg,0.90,,score_threshold
+1201,train_01201.jpg,22,fritillary,test,880,image_03455.jpg,0.90,,score_threshold
+1307,train_01307.jpg,22,fritillary,test,842,image_03405.jpg,0.90,,score_threshold
+1447,train_01447.jpg,22,fritillary,test,817,image_03374.jpg,0.90,,score_threshold
+4140,train_04140.jpg,23,red ginger,train,232,image_06832.jpg,0.95,,score_threshold
+4174,train_04174.jpg,23,red ginger,val,235,image_06834.jpg,0.95,,score_threshold
+4492,train_04492.jpg,23,red ginger,train,236,image_08051.jpg,0.94,,score_threshold
+320,train_00320.jpg,23,red ginger,test,900,image_06844.jpg,0.92,,score_threshold
+783,train_00783.jpg,23,red ginger,test,892,image_06827.jpg,0.92,,score_threshold
+1877,train_01877.jpg,23,red ginger,val,236,image_06817.jpg,0.92,,score_threshold
+2416,train_02416.jpg,23,red ginger,val,230,image_06814.jpg,0.92,,score_threshold
+4272,train_04272.jpg,24,grape hyacinth,test,918,image_06597.jpg,0.95,,score_threshold
+473,train_00473.jpg,24,grape hyacinth,val,243,image_06599.jpg,0.94,,score_threshold
+2552,train_02552.jpg,24,grape hyacinth,test,921,image_06602.jpg,0.94,,score_threshold
+2778,train_02778.jpg,24,grape hyacinth,train,244,image_06601.jpg,0.94,,score_threshold
+120,train_00120.jpg,24,grape hyacinth,val,240,image_06580.jpg,0.92,,score_threshold
+217,train_00217.jpg,24,grape hyacinth,train,248,image_06574.jpg,0.92,,score_threshold
+272,train_00272.jpg,24,grape hyacinth,val,248,image_06594.jpg,0.92,,score_threshold
+1283,train_01283.jpg,25,corn poppy,val,250,image_06520.jpg,0.94,,score_threshold
+2593,train_02593.jpg,25,corn poppy,val,252,image_06518.jpg,0.94,,score_threshold
+4334,train_04334.jpg,25,corn poppy,test,930,image_06490.jpg,0.94,,score_threshold
+5116,train_05116.jpg,25,corn poppy,val,255,image_06512.jpg,0.94,,score_threshold
+6269,train_06269.jpg,25,corn poppy,test,937,image_06499.jpg,0.94,,score_threshold
+6414,train_06414.jpg,25,corn poppy,test,942,image_06504.jpg,0.94,,score_threshold
+214,train_00214.jpg,25,corn poppy,test,938,image_06500.jpg,0.92,,score_threshold
+629,train_00629.jpg,26,prince of wales feathers,val,267,image_06850.jpg,0.20,null,min_per_class_fallback
+1061,train_01061.jpg,26,prince of wales feathers,test,958,image_06875.jpg,0.20,null,min_per_class_fallback
+2796,train_02796.jpg,26,prince of wales feathers,test,949,image_06851.jpg,0.20,null,min_per_class_fallback
+5104,train_05104.jpg,26,prince of wales feathers,val,263,image_06858.jpg,0.20,null,min_per_class_fallback
+6510,train_06510.jpg,26,prince of wales feathers,test,953,image_06864.jpg,0.20,null,min_per_class_fallback
+34,train_00034.jpg,27,stemless gentian,test,973,image_05216.jpg,0.90,,score_threshold
+133,train_00133.jpg,27,stemless gentian,test,974,image_05217.jpg,0.90,,score_threshold
+218,train_00218.jpg,27,stemless gentian,train,272,image_05230.jpg,0.90,,score_threshold
+309,train_00309.jpg,27,stemless gentian,test,1004,image_05262.jpg,0.90,,score_threshold
+313,train_00313.jpg,27,stemless gentian,test,986,image_05237.jpg,0.90,,score_threshold
+315,train_00315.jpg,27,stemless gentian,test,988,image_05239.jpg,0.90,,score_threshold
+598,train_00598.jpg,27,stemless gentian,test,1014,image_05277.jpg,0.90,,score_threshold
+614,train_00614.jpg,27,stemless gentian,test,1002,image_05257.jpg,0.90,,score_threshold
+835,train_00835.jpg,27,stemless gentian,test,995,image_05249.jpg,0.90,,score_threshold
+880,train_00880.jpg,27,stemless gentian,test,979,image_05223.jpg,0.90,,score_threshold
+887,train_00887.jpg,27,stemless gentian,test,978,image_05222.jpg,0.90,,score_threshold
+5152,train_05152.jpg,28,artichoke,test,1042,image_04119.jpg,0.94,,score_threshold
+616,train_00616.jpg,28,artichoke,val,281,image_04113.jpg,0.92,,score_threshold
+2386,train_02386.jpg,28,artichoke,test,1043,image_04120.jpg,0.92,,score_threshold
+2424,train_02424.jpg,28,artichoke,val,282,image_04128.jpg,0.92,,score_threshold
+3620,train_03620.jpg,28,artichoke,test,1064,image_04148.jpg,0.92,,score_threshold
+61,train_00061.jpg,28,artichoke,test,1047,image_04125.jpg,0.90,,score_threshold
+91,train_00091.jpg,28,artichoke,test,1016,image_04082.jpg,0.90,,score_threshold
+298,train_00298.jpg,28,artichoke,test,1055,image_04137.jpg,0.90,,score_threshold
+396,train_00396.jpg,28,artichoke,test,1035,image_04109.jpg,0.90,,score_threshold
+523,train_00523.jpg,28,artichoke,test,1051,image_04132.jpg,0.90,,score_threshold
+628,train_00628.jpg,28,artichoke,test,1046,image_04124.jpg,0.90,,score_threshold
+661,train_00661.jpg,28,artichoke,train,289,image_04123.jpg,0.90,,score_threshold
+464,train_00464.jpg,29,sweet william,test,1091,image_03487.jpg,0.94,,score_threshold
+2098,train_02098.jpg,29,sweet william,test,1124,image_03530.jpg,0.94,,score_threshold
+2411,train_02411.jpg,29,sweet william,test,1137,image_03544.jpg,0.94,,score_threshold
+2462,train_02462.jpg,29,sweet william,train,294,image_03484.jpg,0.94,,score_threshold
+2629,train_02629.jpg,29,sweet william,test,1083,image_03475.jpg,0.94,,score_threshold
+3228,train_03228.jpg,29,sweet william,test,1118,image_03522.jpg,0.94,,score_threshold
+3502,train_03502.jpg,29,sweet william,test,1126,image_03532.jpg,0.94,,score_threshold
+4252,train_04252.jpg,29,sweet william,test,1082,image_03474.jpg,0.94,,score_threshold
+4997,train_04997.jpg,29,sweet william,test,1131,image_03537.jpg,0.94,,score_threshold
+6457,train_06457.jpg,29,sweet william,test,1103,image_03502.jpg,0.94,,score_threshold
+75,train_00075.jpg,29,sweet william,test,1133,image_03540.jpg,0.92,,score_threshold
+213,train_00213.jpg,29,sweet william,test,1108,image_03509.jpg,0.92,,score_threshold
+595,train_00595.jpg,29,sweet william,train,291,image_03489.jpg,0.92,,score_threshold
+646,train_00646.jpg,29,sweet william,test,1087,image_03481.jpg,0.92,,score_threshold
+1480,train_01480.jpg,30,carnation,train,303,image_06909.jpg,0.95,,score_threshold
+2215,train_02215.jpg,30,carnation,test,1148,image_06905.jpg,0.95,,score_threshold
+2349,train_02349.jpg,30,carnation,test,1158,image_06924.jpg,0.95,,score_threshold
+2964,train_02964.jpg,30,carnation,test,1147,image_06903.jpg,0.95,,score_threshold
+3206,train_03206.jpg,30,carnation,test,1167,image_08071.jpg,0.95,,score_threshold
+3801,train_03801.jpg,30,carnation,train,301,image_08075.jpg,0.95,,score_threshold
+4259,train_04259.jpg,30,carnation,test,1162,image_06928.jpg,0.95,,score_threshold
+4576,train_04576.jpg,30,carnation,test,1159,image_06925.jpg,0.95,,score_threshold
+707,train_00707.jpg,31,garden phlox,test,1179,image_05605.jpg,0.94,,score_threshold
+2382,train_02382.jpg,31,garden phlox,test,1194,image_05628.jpg,0.94,,score_threshold
+3040,train_03040.jpg,31,garden phlox,train,311,image_05585.jpg,0.94,,score_threshold
+302,train_00302.jpg,31,garden phlox,test,1175,image_05596.jpg,0.92,,score_threshold
+1945,train_01945.jpg,31,garden phlox,test,1182,image_05610.jpg,0.92,,score_threshold
+3156,train_03156.jpg,31,garden phlox,val,312,image_05600.jpg,0.92,,score_threshold
+4569,train_04569.jpg,31,garden phlox,val,319,image_05598.jpg,0.92,,score_threshold
+6020,train_06020.jpg,32,love in the mist,test,1199,image_06455.jpg,0.95,,score_threshold
+625,train_00625.jpg,32,love in the mist,train,328,image_06468.jpg,0.94,,score_threshold
+551,train_00551.jpg,32,love in the mist,val,322,image_06441.jpg,0.92,,score_threshold
+636,train_00636.jpg,32,love in the mist,val,326,image_06467.jpg,0.92,,score_threshold
+1368,train_01368.jpg,32,love in the mist,test,1213,image_06477.jpg,0.92,,score_threshold
+2412,train_02412.jpg,32,love in the mist,test,1220,image_06486.jpg,0.92,,score_threshold
+2853,train_02853.jpg,32,love in the mist,val,325,image_06442.jpg,0.92,,score_threshold
+240,train_00240.jpg,33,mexican aster,train,336,image_06956.jpg,0.90,,score_threshold
+437,train_00437.jpg,33,mexican aster,val,331,image_06937.jpg,0.90,,score_threshold
+489,train_00489.jpg,33,mexican aster,test,1229,image_06951.jpg,0.90,,score_threshold
+516,train_00516.jpg,33,mexican aster,test,1237,image_06963.jpg,0.90,,score_threshold
+517,train_00517.jpg,33,mexican aster,test,1226,image_06938.jpg,0.90,,score_threshold
+727,train_00727.jpg,33,mexican aster,train,335,image_06962.jpg,0.90,,score_threshold
+4208,train_04208.jpg,34,alpine sea holly,test,1250,image_06988.jpg,0.92,,score_threshold
+5408,train_05408.jpg,34,alpine sea holly,test,1249,image_06987.jpg,0.92,,score_threshold
+6451,train_06451.jpg,34,alpine sea holly,train,347,image_06994.jpg,0.92,,score_threshold
+159,train_00159.jpg,34,alpine sea holly,test,1248,image_06986.jpg,0.90,,score_threshold
+684,train_00684.jpg,34,alpine sea holly,test,1251,image_06990.jpg,0.90,,score_threshold
+728,train_00728.jpg,34,alpine sea holly,test,1263,image_08085.jpg,0.90,,score_threshold
+1092,train_01092.jpg,34,alpine sea holly,test,1259,image_07001.jpg,0.90,,score_threshold
+649,train_00649.jpg,35,ruby-lipped cattleya,val,359,image_04356.jpg,0.92,,score_threshold
+4586,train_04586.jpg,35,ruby-lipped cattleya,test,1265,image_04328.jpg,0.92,,score_threshold
+4768,train_04768.jpg,35,ruby-lipped cattleya,train,353,image_04400.jpg,0.92,,score_threshold
+40,train_00040.jpg,35,ruby-lipped cattleya,val,356,image_04350.jpg,0.90,,score_threshold
+68,train_00068.jpg,35,ruby-lipped cattleya,test,1305,image_04383.jpg,0.90,,score_threshold
+194,train_00194.jpg,35,ruby-lipped cattleya,train,352,image_04395.jpg,0.90,,score_threshold
+312,train_00312.jpg,35,ruby-lipped cattleya,val,354,image_04366.jpg,0.90,,score_threshold
+345,train_00345.jpg,35,ruby-lipped cattleya,test,1290,image_04365.jpg,0.90,,score_threshold
+394,train_00394.jpg,35,ruby-lipped cattleya,train,357,image_04369.jpg,0.90,,score_threshold
+398,train_00398.jpg,35,ruby-lipped cattleya,test,1270,image_04336.jpg,0.90,,score_threshold
+738,train_00738.jpg,35,ruby-lipped cattleya,test,1311,image_04390.jpg,0.90,,score_threshold
+952,train_00952.jpg,35,ruby-lipped cattleya,test,1268,image_04334.jpg,0.90,,score_threshold
+2281,train_02281.jpg,36,cape flower,test,1369,image_03794.jpg,0.92,,score_threshold
+115,train_00115.jpg,36,cape flower,test,1373,image_03798.jpg,0.90,,score_threshold
+139,train_00139.jpg,36,cape flower,test,1326,image_03742.jpg,0.90,,score_threshold
+147,train_00147.jpg,36,cape flower,test,1388,image_03817.jpg,0.90,,score_threshold
+171,train_00171.jpg,36,cape flower,test,1335,image_03752.jpg,0.90,,score_threshold
+244,train_00244.jpg,36,cape flower,test,1367,image_03792.jpg,0.90,,score_threshold
+518,train_00518.jpg,36,cape flower,test,1324,image_03740.jpg,0.90,,score_threshold
+589,train_00589.jpg,36,cape flower,test,1387,image_03816.jpg,0.90,,score_threshold
+836,train_00836.jpg,36,cape flower,train,361,image_03811.jpg,0.90,,score_threshold
+1048,train_01048.jpg,36,cape flower,test,1404,image_07296.jpg,0.90,,score_threshold
+1275,train_01275.jpg,36,cape flower,test,1358,image_03778.jpg,0.90,,score_threshold
+1290,train_01290.jpg,36,cape flower,train,365,image_03769.jpg,0.90,,score_threshold
+1363,train_01363.jpg,36,cape flower,test,1399,image_07289.jpg,0.90,,score_threshold
+1497,train_01497.jpg,36,cape flower,test,1375,image_03801.jpg,0.90,,score_threshold
+1504,train_01504.jpg,36,cape flower,test,1363,image_03785.jpg,0.90,,score_threshold
+1530,train_01530.jpg,36,cape flower,test,1337,image_03754.jpg,0.90,,score_threshold
+1646,train_01646.jpg,36,cape flower,test,1384,image_03812.jpg,0.90,,score_threshold
+1062,train_01062.jpg,37,great masterwort,test,1435,image_05838.jpg,0.90,,score_threshold
+1508,train_01508.jpg,37,great masterwort,test,1409,image_05799.jpg,0.90,,score_threshold
+1547,train_01547.jpg,37,great masterwort,test,1425,image_05821.jpg,0.90,,score_threshold
+1644,train_01644.jpg,37,great masterwort,test,1442,image_05848.jpg,0.90,,score_threshold
+1711,train_01711.jpg,37,great masterwort,test,1428,image_05826.jpg,0.90,,score_threshold
+2178,train_02178.jpg,37,great masterwort,test,1413,image_05804.jpg,0.90,,score_threshold
+2241,train_02241.jpg,37,great masterwort,test,1421,image_05816.jpg,0.90,,score_threshold
+2418,train_02418.jpg,37,great masterwort,test,1412,image_05803.jpg,0.90,,score_threshold
+2897,train_02897.jpg,37,great masterwort,test,1411,image_05802.jpg,0.90,,score_threshold
+605,train_00605.jpg,38,siam tulip,test,1463,image_08081.jpg,0.92,,score_threshold
+4244,train_04244.jpg,38,siam tulip,train,382,image_07030.jpg,0.92,,score_threshold
+81,train_00081.jpg,38,siam tulip,val,382,image_07011.jpg,0.90,,score_threshold
+236,train_00236.jpg,38,siam tulip,test,1458,image_07038.jpg,0.90,,score_threshold
+329,train_00329.jpg,38,siam tulip,test,1461,image_07044.jpg,0.90,,score_threshold
+383,train_00383.jpg,38,siam tulip,train,380,image_07039.jpg,0.90,,score_threshold
+500,train_00500.jpg,38,siam tulip,val,381,image_07015.jpg,0.90,,score_threshold
+1359,train_01359.jpg,39,lenten rose,test,1496,image_04607.jpg,0.92,,score_threshold
+2348,train_02348.jpg,39,lenten rose,test,1500,image_04612.jpg,0.92,,score_threshold
+3008,train_03008.jpg,39,lenten rose,test,1472,image_04577.jpg,0.92,,score_threshold
+3420,train_03420.jpg,39,lenten rose,val,394,image_04616.jpg,0.92,,score_threshold
+3488,train_03488.jpg,39,lenten rose,test,1476,image_04584.jpg,0.92,,score_threshold
+369,train_00369.jpg,39,lenten rose,test,1487,image_04596.jpg,0.90,,score_threshold
+511,train_00511.jpg,39,lenten rose,test,1508,image_04622.jpg,0.90,,score_threshold
+532,train_00532.jpg,39,lenten rose,test,1503,image_04617.jpg,0.90,,score_threshold
+601,train_00601.jpg,39,lenten rose,train,395,image_04563.jpg,0.90,,score_threshold
+722,train_00722.jpg,39,lenten rose,test,1491,image_04600.jpg,0.90,,score_threshold
+785,train_00785.jpg,39,lenten rose,train,396,image_04586.jpg,0.90,,score_threshold
+22,train_00022.jpg,40,barbeton daisy,test,1558,image_02248.jpg,0.90,,score_threshold
+169,train_00169.jpg,40,barbeton daisy,test,1609,image_02305.jpg,0.90,,score_threshold
+226,train_00226.jpg,40,barbeton daisy,val,402,image_02259.jpg,0.90,,score_threshold
+231,train_00231.jpg,40,barbeton daisy,train,400,image_02205.jpg,0.90,,score_threshold
+328,train_00328.jpg,40,barbeton daisy,val,406,image_02239.jpg,0.90,,score_threshold
+662,train_00662.jpg,40,barbeton daisy,test,1586,image_02282.jpg,0.90,,score_threshold
+676,train_00676.jpg,40,barbeton daisy,test,1572,image_02265.jpg,0.90,,score_threshold
+730,train_00730.jpg,40,barbeton daisy,test,1613,image_02311.jpg,0.90,,score_threshold
+1126,train_01126.jpg,40,barbeton daisy,test,1548,image_02236.jpg,0.90,,score_threshold
+1185,train_01185.jpg,40,barbeton daisy,test,1602,image_02298.jpg,0.90,,score_threshold
+1263,train_01263.jpg,40,barbeton daisy,train,402,image_02209.jpg,0.90,,score_threshold
+1475,train_01475.jpg,40,barbeton daisy,test,1573,image_02266.jpg,0.90,,score_threshold
+1493,train_01493.jpg,40,barbeton daisy,test,1519,image_02199.jpg,0.90,,score_threshold
+1723,train_01723.jpg,40,barbeton daisy,test,1570,image_02263.jpg,0.90,,score_threshold
+1768,train_01768.jpg,40,barbeton daisy,test,1523,image_02206.jpg,0.90,,score_threshold
+1815,train_01815.jpg,40,barbeton daisy,train,406,image_02191.jpg,0.90,,score_threshold
+2119,train_02119.jpg,40,barbeton daisy,train,408,image_02310.jpg,0.90,,score_threshold
+2152,train_02152.jpg,40,barbeton daisy,test,1595,image_02291.jpg,0.90,,score_threshold
+2194,train_02194.jpg,40,barbeton daisy,train,409,image_02275.jpg,0.90,,score_threshold
+2208,train_02208.jpg,40,barbeton daisy,test,1533,image_02219.jpg,0.90,,score_threshold
+1960,train_01960.jpg,41,daffodil,test,1656,image_05743.jpg,1.00,,score_threshold
+2541,train_02541.jpg,41,daffodil,test,1621,image_05690.jpg,1.00,,score_threshold
+4071,train_04071.jpg,41,daffodil,test,1618,image_05686.jpg,1.00,,score_threshold
+5975,train_05975.jpg,41,daffodil,test,1626,image_05697.jpg,1.00,,score_threshold
+529,train_00529.jpg,41,daffodil,test,1641,image_05716.jpg,0.95,,score_threshold
+2425,train_02425.jpg,41,daffodil,val,419,image_05711.jpg,0.95,,score_threshold
+3559,train_03559.jpg,41,daffodil,test,1644,image_05725.jpg,0.95,,score_threshold
+3811,train_03811.jpg,41,daffodil,test,1631,image_05704.jpg,0.95,,score_threshold
+3835,train_03835.jpg,41,daffodil,test,1627,image_05700.jpg,0.95,,score_threshold
+993,train_00993.jpg,42,sword lily,test,1669,image_02330.jpg,0.90,,score_threshold
+2135,train_02135.jpg,42,sword lily,test,1672,image_02333.jpg,0.90,,score_threshold
+2784,train_02784.jpg,42,sword lily,test,1715,image_02387.jpg,0.90,,score_threshold
+4028,train_04028.jpg,42,sword lily,test,1722,image_02394.jpg,0.90,,score_threshold
+4032,train_04032.jpg,42,sword lily,test,1729,image_02403.jpg,0.90,,score_threshold
+4315,train_04315.jpg,42,sword lily,train,428,image_02353.jpg,0.90,,score_threshold
+6117,train_06117.jpg,42,sword lily,test,1724,image_02396.jpg,0.90,,score_threshold
+0,train_00000.jpg,43,poinsettia,test,1772,image_01496.jpg,1.00,,score_threshold
+789,train_00789.jpg,43,poinsettia,test,1780,image_01506.jpg,1.00,,score_threshold
+1571,train_01571.jpg,43,poinsettia,test,1795,image_01523.jpg,1.00,,score_threshold
+1600,train_01600.jpg,43,poinsettia,test,1788,image_01514.jpg,1.00,,score_threshold
+1798,train_01798.jpg,43,poinsettia,test,1810,image_01544.jpg,1.00,,score_threshold
+1948,train_01948.jpg,43,poinsettia,test,1834,image_01576.jpg,1.00,,score_threshold
+3029,train_03029.jpg,43,poinsettia,test,1800,image_01530.jpg,1.00,,score_threshold
+3514,train_03514.jpg,43,poinsettia,test,1839,image_01583.jpg,1.00,,score_threshold
+3760,train_03760.jpg,43,poinsettia,val,438,image_01571.jpg,1.00,,score_threshold
+3773,train_03773.jpg,43,poinsettia,test,1807,image_01540.jpg,1.00,,score_threshold
+6059,train_06059.jpg,43,poinsettia,train,434,image_01528.jpg,1.00,,score_threshold
+6525,train_06525.jpg,43,poinsettia,test,1767,image_01491.jpg,1.00,,score_threshold
+385,train_00385.jpg,43,poinsettia,test,1785,image_01511.jpg,0.95,,score_threshold
+842,train_00842.jpg,43,poinsettia,test,1836,image_01578.jpg,0.95,,score_threshold
+859,train_00859.jpg,43,poinsettia,test,1775,image_01501.jpg,0.95,,score_threshold
+199,train_00199.jpg,44,bolero deep blue,test,1848,image_07147.jpg,0.80,,min_per_class_fallback
+752,train_00752.jpg,44,bolero deep blue,val,446,image_07139.jpg,0.80,,min_per_class_fallback
+3612,train_03612.jpg,44,bolero deep blue,test,1853,image_07155.jpg,0.80,,min_per_class_fallback
+4901,train_04901.jpg,44,bolero deep blue,train,447,image_07135.jpg,0.80,,min_per_class_fallback
+5228,train_05228.jpg,44,bolero deep blue,test,1859,image_08098.jpg,0.80,,min_per_class_fallback
+273,train_00273.jpg,45,wallflower,test,1998,image_01099.jpg,0.90,,score_threshold
+362,train_00362.jpg,45,wallflower,test,1867,image_00954.jpg,0.90,,score_threshold
+386,train_00386.jpg,45,wallflower,test,1889,image_00980.jpg,0.90,,score_threshold
+701,train_00701.jpg,45,wallflower,val,457,image_01087.jpg,0.90,,score_threshold
+808,train_00808.jpg,45,wallflower,test,2011,image_01114.jpg,0.90,,score_threshold
+1031,train_01031.jpg,45,wallflower,test,1881,image_00970.jpg,0.90,,score_threshold
+1395,train_01395.jpg,45,wallflower,test,1872,image_00959.jpg,0.90,,score_threshold
+2406,train_02406.jpg,45,wallflower,test,1926,image_01020.jpg,0.90,,score_threshold
+2639,train_02639.jpg,45,wallflower,test,1953,image_01051.jpg,0.90,,score_threshold
+3329,train_03329.jpg,45,wallflower,test,1891,image_00982.jpg,0.90,,score_threshold
+5232,train_05232.jpg,45,wallflower,test,1918,image_01011.jpg,0.90,,score_threshold
+5592,train_05592.jpg,45,wallflower,test,1914,image_01006.jpg,0.90,,score_threshold
+543,train_00543.jpg,46,marigold,test,2046,image_04966.jpg,0.95,,score_threshold
+682,train_00682.jpg,46,marigold,test,2060,image_04987.jpg,0.95,,score_threshold
+813,train_00813.jpg,46,marigold,train,466,image_04970.jpg,0.95,,score_threshold
+1382,train_01382.jpg,46,marigold,val,464,image_04961.jpg,0.95,,score_threshold
+1649,train_01649.jpg,46,marigold,val,469,image_04985.jpg,0.95,,score_threshold
+1902,train_01902.jpg,46,marigold,test,2037,image_04954.jpg,0.95,,score_threshold
+1925,train_01925.jpg,46,marigold,val,462,image_04969.jpg,0.95,,score_threshold
+2148,train_02148.jpg,46,marigold,test,2050,image_04973.jpg,0.95,,score_threshold
+2834,train_02834.jpg,46,marigold,test,2048,image_04971.jpg,0.95,,score_threshold
+3824,train_03824.jpg,46,marigold,test,2055,image_04980.jpg,0.95,,score_threshold
+3957,train_03957.jpg,46,marigold,val,467,image_05009.jpg,0.95,,score_threshold
+254,train_00254.jpg,47,buttercup,test,2100,image_04647.jpg,0.94,,score_threshold
+718,train_00718.jpg,47,buttercup,test,2094,image_04639.jpg,0.94,,score_threshold
+1379,train_01379.jpg,47,buttercup,test,2129,image_04687.jpg,0.94,,score_threshold
+2313,train_02313.jpg,47,buttercup,test,2084,image_04627.jpg,0.94,,score_threshold
+2482,train_02482.jpg,47,buttercup,test,2124,image_04680.jpg,0.94,,score_threshold
+3290,train_03290.jpg,47,buttercup,test,2116,image_04668.jpg,0.94,,score_threshold
+3579,train_03579.jpg,47,buttercup,test,2117,image_04669.jpg,0.94,,score_threshold
+4149,train_04149.jpg,47,buttercup,test,2120,image_04674.jpg,0.94,,score_threshold
+4618,train_04618.jpg,47,buttercup,val,478,image_04679.jpg,0.94,,score_threshold
+5854,train_05854.jpg,47,buttercup,test,2088,image_04632.jpg,0.94,,score_threshold
+5942,train_05942.jpg,47,buttercup,train,479,image_04663.jpg,0.94,,score_threshold
+1442,train_01442.jpg,48,oxeye daisy,test,2149,image_06222.jpg,0.94,,score_threshold
+2102,train_02102.jpg,48,oxeye daisy,val,484,image_06217.jpg,0.94,,score_threshold
+2436,train_02436.jpg,48,oxeye daisy,train,483,image_06218.jpg,0.94,,score_threshold
+3200,train_03200.jpg,48,oxeye daisy,test,2140,image_06208.jpg,0.94,,score_threshold
+3723,train_03723.jpg,48,oxeye daisy,test,2160,image_06244.jpg,0.94,,score_threshold
+3741,train_03741.jpg,48,oxeye daisy,train,482,image_06214.jpg,0.94,,score_threshold
+5037,train_05037.jpg,48,oxeye daisy,val,485,image_06223.jpg,0.94,,score_threshold
+5145,train_05145.jpg,48,oxeye daisy,test,2158,image_06238.jpg,0.94,,score_threshold
+4105,train_04105.jpg,49,common dandelion,test,2172,image_06309.jpg,0.95,,score_threshold
+6318,train_06318.jpg,49,common dandelion,test,2179,image_06318.jpg,0.95,,score_threshold
+138,train_00138.jpg,49,common dandelion,test,2213,image_06539.jpg,0.94,,score_threshold
+237,train_00237.jpg,49,common dandelion,val,491,image_06553.jpg,0.94,,score_threshold
+307,train_00307.jpg,49,common dandelion,test,2212,image_06538.jpg,0.94,,score_threshold
+3285,train_03285.jpg,49,common dandelion,test,2165,image_06299.jpg,0.94,,score_threshold
+4237,train_04237.jpg,49,common dandelion,test,2220,image_06548.jpg,0.94,,score_threshold
+4642,train_04642.jpg,49,common dandelion,train,497,image_06550.jpg,0.94,,score_threshold
+5969,train_05969.jpg,49,common dandelion,test,2209,image_06535.jpg,0.94,,score_threshold
+80,train_00080.jpg,49,common dandelion,test,2208,image_06533.jpg,0.92,,score_threshold
+2367,train_02367.jpg,49,common dandelion,train,492,image_06547.jpg,0.92,,score_threshold
+2520,train_02520.jpg,49,common dandelion,test,2171,image_06306.jpg,0.92,,score_threshold
+60,train_00060.jpg,49,common dandelion,test,2218,image_06545.jpg,0.90,,score_threshold
+389,train_00389.jpg,49,common dandelion,test,2178,image_06317.jpg,0.90,,score_threshold
+561,train_00561.jpg,49,common dandelion,val,490,image_06543.jpg,0.90,,score_threshold
+4423,train_04423.jpg,50,petunia,test,2444,image_01351.jpg,0.95,,score_threshold
+5594,train_05594.jpg,50,petunia,test,2253,image_03913.jpg,0.95,,score_threshold
+6106,train_06106.jpg,50,petunia,test,2251,image_03914.jpg,0.95,,score_threshold
+112,train_00112.jpg,50,petunia,test,2402,image_03958.jpg,0.94,,score_threshold
+125,train_00125.jpg,50,petunia,train,500,image_03955.jpg,0.94,,score_threshold
+688,train_00688.jpg,50,petunia,test,2273,image_03980.jpg,0.94,,score_threshold
+733,train_00733.jpg,50,petunia,test,2250,image_03943.jpg,0.94,,score_threshold
+1438,train_01438.jpg,50,petunia,test,2447,image_03934.jpg,0.94,,score_threshold
+1915,train_01915.jpg,50,petunia,test,2392,image_03933.jpg,0.94,,score_threshold
+2737,train_02737.jpg,50,petunia,train,503,image_03935.jpg,0.94,,score_threshold
+3751,train_03751.jpg,50,petunia,test,2302,image_03919.jpg,0.94,,score_threshold
+3803,train_03803.jpg,50,petunia,test,2295,image_03983.jpg,0.94,,score_threshold
+4384,train_04384.jpg,50,petunia,test,2246,image_01348.jpg,0.94,,score_threshold
+4602,train_04602.jpg,50,petunia,test,2346,image_03948.jpg,0.94,,score_threshold
+5127,train_05127.jpg,50,petunia,test,2446,image_03925.jpg,0.94,,score_threshold
+5374,train_05374.jpg,50,petunia,test,2341,image_03950.jpg,0.94,,score_threshold
+6102,train_06102.jpg,50,petunia,test,2388,image_03990.jpg,0.94,,score_threshold
+299,train_00299.jpg,50,petunia,test,2319,image_03989.jpg,0.92,,score_threshold
+378,train_00378.jpg,50,petunia,val,500,image_01335.jpg,0.92,,score_threshold
+492,train_00492.jpg,50,petunia,test,2387,image_03959.jpg,0.92,,score_threshold
+575,train_00575.jpg,50,petunia,test,2258,image_01344.jpg,0.92,,score_threshold
+850,train_00850.jpg,50,petunia,test,2357,image_03981.jpg,0.92,,score_threshold
+1239,train_01239.jpg,50,petunia,test,2469,image_03960.jpg,0.92,,score_threshold
+1254,train_01254.jpg,50,petunia,test,2368,image_01353.jpg,0.92,,score_threshold
+1408,train_01408.jpg,50,petunia,test,2296,image_03917.jpg,0.92,,score_threshold
+1585,train_01585.jpg,50,petunia,test,2307,image_03992.jpg,0.92,,score_threshold
+1673,train_01673.jpg,50,petunia,test,2285,image_03956.jpg,0.92,,score_threshold
+1674,train_01674.jpg,50,petunia,test,2257,image_03945.jpg,0.92,,score_threshold
+1717,train_01717.jpg,50,petunia,test,2396,image_01336.jpg,0.92,,score_threshold
+1967,train_01967.jpg,50,petunia,test,2393,image_01333.jpg,0.92,,score_threshold
+2230,train_02230.jpg,50,petunia,test,2420,image_03969.jpg,0.92,,score_threshold
+2459,train_02459.jpg,50,petunia,test,2343,image_01328.jpg,0.92,,score_threshold
+2619,train_02619.jpg,50,petunia,test,2415,image_03965.jpg,0.92,,score_threshold
+2935,train_02935.jpg,50,petunia,test,2385,image_01357.jpg,0.92,,score_threshold
+2987,train_02987.jpg,50,petunia,test,2459,image_03971.jpg,0.92,,score_threshold
+3021,train_03021.jpg,50,petunia,test,2248,image_03944.jpg,0.92,,score_threshold
+3124,train_03124.jpg,50,petunia,test,2249,image_03928.jpg,0.92,,score_threshold
+3146,train_03146.jpg,50,petunia,test,2327,image_03938.jpg,0.92,,score_threshold
+3254,train_03254.jpg,50,petunia,test,2292,image_03918.jpg,0.92,,score_threshold
+3326,train_03326.jpg,50,petunia,test,2427,image_01374.jpg,0.92,,score_threshold
+3362,train_03362.jpg,50,petunia,test,2287,image_01346.jpg,0.92,,score_threshold
+2783,train_02783.jpg,51,wild pansy,test,2510,image_04206.jpg,0.94,,score_threshold
+4280,train_04280.jpg,51,wild pansy,test,2529,image_04231.jpg,0.94,,score_threshold
+6132,train_06132.jpg,51,wild pansy,test,2480,image_04168.jpg,0.94,,score_threshold
+1219,train_01219.jpg,51,wild pansy,train,515,image_04208.jpg,0.92,,score_threshold
+7,train_00007.jpg,51,wild pansy,test,2477,image_04163.jpg,0.90,,score_threshold
+130,train_00130.jpg,51,wild pansy,val,513,image_04166.jpg,0.90,,score_threshold
+221,train_00221.jpg,51,wild pansy,test,2492,image_04184.jpg,0.90,,score_threshold
+288,train_00288.jpg,51,wild pansy,test,2508,image_04203.jpg,0.90,,score_threshold
+467,train_00467.jpg,51,wild pansy,test,2474,image_04160.jpg,0.90,,score_threshold
+476,train_00476.jpg,51,wild pansy,train,516,image_04224.jpg,0.90,,score_threshold
+624,train_00624.jpg,51,wild pansy,test,2515,image_04213.jpg,0.90,,score_threshold
+692,train_00692.jpg,51,wild pansy,test,2512,image_04210.jpg,0.90,,score_threshold
+743,train_00743.jpg,51,wild pansy,val,514,image_04207.jpg,0.90,,score_threshold
+774,train_00774.jpg,51,wild pansy,test,2526,image_04228.jpg,0.90,,score_threshold
+470,train_00470.jpg,52,primula,test,2552,image_03656.jpg,0.94,,score_threshold
+3385,train_03385.jpg,52,primula,train,520,image_03681.jpg,0.94,,score_threshold
+3943,train_03943.jpg,52,primula,test,2576,image_03686.jpg,0.94,,score_threshold
+3973,train_03973.jpg,52,primula,test,2610,image_03733.jpg,0.94,,score_threshold
+4818,train_04818.jpg,52,primula,test,2607,image_03727.jpg,0.94,,score_threshold
+6241,train_06241.jpg,52,primula,test,2571,image_03680.jpg,0.94,,score_threshold
+6505,train_06505.jpg,52,primula,test,2586,image_03699.jpg,0.94,,score_threshold
+2902,train_02902.jpg,52,primula,test,2560,image_03668.jpg,0.92,,score_threshold
+157,train_00157.jpg,52,primula,test,2608,image_03728.jpg,0.90,,score_threshold
+183,train_00183.jpg,52,primula,val,528,image_03708.jpg,0.90,,score_threshold
+432,train_00432.jpg,52,primula,train,521,image_03730.jpg,0.90,,score_threshold
+557,train_00557.jpg,52,primula,test,2565,image_03673.jpg,0.90,,score_threshold
+988,train_00988.jpg,52,primula,test,2591,image_03705.jpg,0.90,,score_threshold
+1276,train_01276.jpg,52,primula,test,2543,image_03646.jpg,0.90,,score_threshold
+1532,train_01532.jpg,52,primula,test,2596,image_03712.jpg,0.90,,score_threshold
+76,train_00076.jpg,53,sunflower,test,2613,image_05402.jpg,1.00,,score_threshold
+522,train_00522.jpg,53,sunflower,test,2649,image_05457.jpg,1.00,,score_threshold
+1179,train_01179.jpg,53,sunflower,test,2634,image_05434.jpg,1.00,,score_threshold
+1853,train_01853.jpg,53,sunflower,test,2648,image_05455.jpg,1.00,,score_threshold
+2337,train_02337.jpg,53,sunflower,test,2621,image_05415.jpg,1.00,,score_threshold
+2499,train_02499.jpg,53,sunflower,test,2639,image_05440.jpg,1.00,,score_threshold
+2677,train_02677.jpg,53,sunflower,test,2616,image_05406.jpg,1.00,,score_threshold
+2696,train_02696.jpg,53,sunflower,test,2626,image_05421.jpg,1.00,,score_threshold
+3149,train_03149.jpg,53,sunflower,test,2625,image_05420.jpg,1.00,,score_threshold
+3650,train_03650.jpg,53,sunflower,test,2628,image_05423.jpg,1.00,,score_threshold
+70,train_00070.jpg,54,pelargonium,test,2658,image_04705.jpg,0.80,,min_per_class_fallback
+1835,train_01835.jpg,54,pelargonium,test,2669,image_04716.jpg,0.80,,min_per_class_fallback
+1740,train_01740.jpg,54,pelargonium,val,544,image_04732.jpg,0.70,,min_per_class_fallback
+2854,train_02854.jpg,54,pelargonium,val,540,image_04763.jpg,0.70,,min_per_class_fallback
+6283,train_06283.jpg,54,pelargonium,test,2666,image_04713.jpg,0.70,,min_per_class_fallback
+3501,train_03501.jpg,55,bishop of llandaff,test,2731,image_02788.jpg,0.90,,score_threshold
+4886,train_04886.jpg,55,bishop of llandaff,train,551,image_02762.jpg,0.90,,score_threshold
+88,train_00088.jpg,55,bishop of llandaff,test,2727,image_02784.jpg,0.80,,min_per_class_fallback
+356,train_00356.jpg,55,bishop of llandaff,test,2705,image_02756.jpg,0.80,,min_per_class_fallback
+510,train_00510.jpg,55,bishop of llandaff,train,554,image_02779.jpg,0.80,,min_per_class_fallback
+3950,train_03950.jpg,56,gaura,test,2819,image_08127.jpg,0.94,,score_threshold
+652,train_00652.jpg,56,gaura,test,2818,image_08125.jpg,0.92,,score_threshold
+2080,train_02080.jpg,56,gaura,test,2815,image_08120.jpg,0.92,,score_threshold
+2645,train_02645.jpg,56,gaura,test,2831,image_08142.jpg,0.92,,score_threshold
+28,train_00028.jpg,56,gaura,test,2827,image_08137.jpg,0.90,,score_threshold
+104,train_00104.jpg,56,gaura,test,2806,image_07257.jpg,0.90,,score_threshold
+121,train_00121.jpg,56,gaura,test,2830,image_08141.jpg,0.90,,score_threshold
+446,train_00446.jpg,56,gaura,test,2835,image_08146.jpg,0.90,,score_threshold
+498,train_00498.jpg,56,gaura,test,2820,image_08128.jpg,0.90,,score_threshold
+512,train_00512.jpg,56,gaura,train,568,image_07235.jpg,0.90,,score_threshold
+548,train_00548.jpg,56,gaura,test,2821,image_08129.jpg,0.90,,score_threshold
+1316,train_01316.jpg,57,geranium,test,2874,image_02681.jpg,0.92,,score_threshold
+2219,train_02219.jpg,57,geranium,test,2909,image_02725.jpg,0.92,,score_threshold
+2589,train_02589.jpg,57,geranium,test,2925,image_02743.jpg,0.92,,score_threshold
+2936,train_02936.jpg,57,geranium,test,2919,image_02736.jpg,0.92,,score_threshold
+3399,train_03399.jpg,57,geranium,train,574,image_02689.jpg,0.92,,score_threshold
+4072,train_04072.jpg,57,geranium,test,2921,image_02739.jpg,0.92,,score_threshold
+4277,train_04277.jpg,57,geranium,test,2911,image_02727.jpg,0.92,,score_threshold
+5685,train_05685.jpg,57,geranium,train,571,image_02684.jpg,0.92,,score_threshold
+6148,train_06148.jpg,57,geranium,test,2901,image_02715.jpg,0.92,,score_threshold
+2,train_00002.jpg,57,geranium,test,2871,image_02677.jpg,0.90,,score_threshold
+151,train_00151.jpg,57,geranium,test,2897,image_02711.jpg,0.90,,score_threshold
+160,train_00160.jpg,57,geranium,test,2852,image_02655.jpg,0.90,,score_threshold
+179,train_00179.jpg,57,geranium,test,2924,image_02742.jpg,0.90,,score_threshold
+189,train_00189.jpg,57,geranium,val,575,image_02694.jpg,0.90,,score_threshold
+209,train_00209.jpg,57,geranium,test,2861,image_02664.jpg,0.90,,score_threshold
+283,train_00283.jpg,57,geranium,test,2873,image_02680.jpg,0.90,,score_threshold
+297,train_00297.jpg,57,geranium,test,2902,image_02717.jpg,0.90,,score_threshold
+410,train_00410.jpg,57,geranium,test,2910,image_02726.jpg,0.90,,score_threshold
+403,train_00403.jpg,58,orange dahlia,test,2940,image_05029.jpg,0.80,,min_per_class_fallback
+323,train_00323.jpg,58,orange dahlia,test,2942,image_05031.jpg,0.60,null,min_per_class_fallback
+3747,train_03747.jpg,58,orange dahlia,test,2944,image_05033.jpg,0.60,null,min_per_class_fallback
+4437,train_04437.jpg,58,orange dahlia,train,580,image_05066.jpg,0.60,,min_per_class_fallback
+6267,train_06267.jpg,58,orange dahlia,test,2947,image_05037.jpg,0.60,marigold,min_per_class_fallback
+3907,train_03907.jpg,59,pink-yellow dahlia?,test,3024,image_02974.jpg,0.90,,score_threshold
+4074,train_04074.jpg,59,pink-yellow dahlia?,train,597,image_02949.jpg,0.90,,score_threshold
+4892,train_04892.jpg,59,pink-yellow dahlia?,train,594,image_02963.jpg,0.90,,score_threshold
+4929,train_04929.jpg,59,pink-yellow dahlia?,test,2994,image_02936.jpg,0.90,,score_threshold
+945,train_00945.jpg,59,pink-yellow dahlia?,val,593,image_02995.jpg,0.88,,min_per_class_fallback
+1921,train_01921.jpg,60,cautleya spicata,test,3083,image_06271.jpg,0.90,,score_threshold
+1949,train_01949.jpg,60,cautleya spicata,train,600,image_06275.jpg,0.90,,score_threshold
+2846,train_02846.jpg,60,cautleya spicata,test,3082,image_06270.jpg,0.90,,score_threshold
+3304,train_03304.jpg,60,cautleya spicata,val,608,image_06253.jpg,0.90,,score_threshold
+3357,train_03357.jpg,60,cautleya spicata,test,3094,image_06290.jpg,0.90,,score_threshold
+3370,train_03370.jpg,60,cautleya spicata,test,3071,image_06251.jpg,0.90,,score_threshold
+3384,train_03384.jpg,60,cautleya spicata,test,3081,image_06269.jpg,0.90,,score_threshold
+5190,train_05190.jpg,60,cautleya spicata,test,3079,image_06266.jpg,0.90,,score_threshold
+145,train_00145.jpg,61,japanese anemone,test,3132,image_08188.jpg,0.94,,score_threshold
+3610,train_03610.jpg,61,japanese anemone,train,617,image_08175.jpg,0.94,,score_threshold
+3528,train_03528.jpg,61,japanese anemone,test,3126,image_08178.jpg,0.92,,score_threshold
+5082,train_05082.jpg,61,japanese anemone,val,612,image_07278.jpg,0.92,,score_threshold
+5707,train_05707.jpg,61,japanese anemone,test,3105,image_07275.jpg,0.92,,score_threshold
+460,train_00460.jpg,61,japanese anemone,val,615,image_08187.jpg,0.90,,score_threshold
+630,train_00630.jpg,61,japanese anemone,test,3121,image_08168.jpg,0.90,,score_threshold
+654,train_00654.jpg,61,japanese anemone,test,3114,image_08155.jpg,0.90,,score_threshold
+750,train_00750.jpg,61,japanese anemone,test,3099,image_07268.jpg,0.90,,score_threshold
+800,train_00800.jpg,62,black-eyed susan,test,3152,image_05872.jpg,0.95,,score_threshold
+1719,train_01719.jpg,62,black-eyed susan,train,625,image_05891.jpg,0.95,,score_threshold
+2315,train_02315.jpg,62,black-eyed susan,test,3163,image_05889.jpg,0.95,,score_threshold
+2381,train_02381.jpg,62,black-eyed susan,val,623,image_05886.jpg,0.95,,score_threshold
+2430,train_02430.jpg,62,black-eyed susan,test,3149,image_05869.jpg,0.95,,score_threshold
+2907,train_02907.jpg,62,black-eyed susan,test,3138,image_05853.jpg,0.95,,score_threshold
+3024,train_03024.jpg,62,black-eyed susan,test,3145,image_05863.jpg,0.95,,score_threshold
+3641,train_03641.jpg,62,black-eyed susan,test,3135,image_05850.jpg,0.95,,score_threshold
+4033,train_04033.jpg,62,black-eyed susan,test,3157,image_05879.jpg,0.95,,score_threshold
+3223,train_03223.jpg,63,silverbush,test,3184,image_06125.jpg,0.80,,min_per_class_fallback
+1503,train_01503.jpg,63,silverbush,test,3192,image_06138.jpg,0.60,,min_per_class_fallback
+3790,train_03790.jpg,63,silverbush,test,3173,image_06109.jpg,0.60,,min_per_class_fallback
+1009,train_01009.jpg,63,silverbush,val,632,image_06103.jpg,0.20,null,min_per_class_fallback
+1056,train_01056.jpg,63,silverbush,train,638,image_06122.jpg,0.20,null,min_per_class_fallback
+2375,train_02375.jpg,64,californian poppy,test,3276,image_03275.jpg,0.95,,score_threshold
+4241,train_04241.jpg,64,californian poppy,test,3279,image_03279.jpg,0.95,,score_threshold
+4247,train_04247.jpg,64,californian poppy,test,3221,image_03207.jpg,0.95,,score_threshold
+4706,train_04706.jpg,64,californian poppy,test,3262,image_03257.jpg,0.95,,score_threshold
+4708,train_04708.jpg,64,californian poppy,test,3249,image_03241.jpg,0.95,,score_threshold
+5178,train_05178.jpg,64,californian poppy,test,3274,image_03273.jpg,0.95,,score_threshold
+430,train_00430.jpg,64,californian poppy,test,3275,image_03274.jpg,0.94,,score_threshold
+527,train_00527.jpg,64,californian poppy,test,3250,image_03242.jpg,0.94,,score_threshold
+531,train_00531.jpg,64,californian poppy,test,3219,image_03205.jpg,0.94,,score_threshold
+593,train_00593.jpg,64,californian poppy,test,3211,image_03196.jpg,0.94,,score_threshold
+762,train_00762.jpg,64,californian poppy,val,646,image_03248.jpg,0.94,,score_threshold
+838,train_00838.jpg,64,californian poppy,val,642,image_03219.jpg,0.94,,score_threshold
+954,train_00954.jpg,64,californian poppy,val,643,image_03272.jpg,0.94,,score_threshold
+1209,train_01209.jpg,64,californian poppy,test,3239,image_03228.jpg,0.94,,score_threshold
+1302,train_01302.jpg,64,californian poppy,test,3270,image_03266.jpg,0.94,,score_threshold
+1334,train_01334.jpg,64,californian poppy,train,641,image_03283.jpg,0.94,,score_threshold
+4415,train_04415.jpg,65,osteospermum,test,3311,image_05561.jpg,0.94,,score_threshold
+626,train_00626.jpg,65,osteospermum,test,3298,image_05546.jpg,0.92,,score_threshold
+1538,train_01538.jpg,65,osteospermum,test,3318,image_05574.jpg,0.92,,score_threshold
+3119,train_03119.jpg,65,osteospermum,val,655,image_05568.jpg,0.92,,score_threshold
+3575,train_03575.jpg,65,osteospermum,test,3309,image_05558.jpg,0.92,,score_threshold
+3635,train_03635.jpg,65,osteospermum,test,3297,image_05545.jpg,0.92,,score_threshold
+4503,train_04503.jpg,65,osteospermum,test,3321,image_05578.jpg,0.92,,score_threshold
+5337,train_05337.jpg,65,osteospermum,val,658,image_05530.jpg,0.92,,score_threshold
+5567,train_05567.jpg,65,osteospermum,test,3314,image_05566.jpg,0.92,,score_threshold
+56,train_00056.jpg,65,osteospermum,test,3322,image_05580.jpg,0.90,,score_threshold
+3539,train_03539.jpg,66,spring crocus,train,667,image_07063.jpg,0.95,,score_threshold
+1837,train_01837.jpg,66,spring crocus,test,3342,image_07084.jpg,0.94,,score_threshold
+1941,train_01941.jpg,66,spring crocus,test,3335,image_07068.jpg,0.94,,score_threshold
+3998,train_03998.jpg,66,spring crocus,train,668,image_07052.jpg,0.94,,score_threshold
+5067,train_05067.jpg,66,spring crocus,test,3328,image_07055.jpg,0.94,,score_threshold
+803,train_00803.jpg,66,spring crocus,test,3324,image_07047.jpg,0.92,,score_threshold
+2034,train_02034.jpg,66,spring crocus,test,3340,image_07079.jpg,0.92,,score_threshold
+3118,train_03118.jpg,67,bearded iris,train,674,image_05906.jpg,0.92,,score_threshold
+3666,train_03666.jpg,67,bearded iris,test,3378,image_05955.jpg,0.92,,score_threshold
+444,train_00444.jpg,67,bearded iris,train,670,image_05937.jpg,0.90,,score_threshold
+526,train_00526.jpg,67,bearded iris,test,3361,image_05929.jpg,0.90,,score_threshold
+846,train_00846.jpg,67,bearded iris,test,3345,image_05903.jpg,0.90,,score_threshold
+1046,train_01046.jpg,67,bearded iris,test,3367,image_05938.jpg,0.90,,score_threshold
+1367,train_01367.jpg,67,bearded iris,val,673,image_05905.jpg,0.90,,score_threshold
+1420,train_01420.jpg,67,bearded iris,test,3350,image_05911.jpg,0.90,,score_threshold
+1988,train_01988.jpg,67,bearded iris,test,3371,image_05943.jpg,0.90,,score_threshold
+105,train_00105.jpg,68,windflower,test,3384,image_05965.jpg,0.90,,score_threshold
+234,train_00234.jpg,68,windflower,test,3409,image_06005.jpg,0.90,,score_threshold
+382,train_00382.jpg,68,windflower,val,683,image_05971.jpg,0.90,,score_threshold
+590,train_00590.jpg,68,windflower,train,681,image_05986.jpg,0.90,,score_threshold
+668,train_00668.jpg,68,windflower,train,684,image_05994.jpg,0.90,,score_threshold
+749,train_00749.jpg,68,windflower,val,688,image_05977.jpg,0.90,,score_threshold
+975,train_00975.jpg,68,windflower,train,683,image_05983.jpg,0.90,,score_threshold
+1292,train_01292.jpg,68,windflower,test,3406,image_05999.jpg,0.90,,score_threshold
+1398,train_01398.jpg,68,windflower,train,682,image_06010.jpg,0.90,,score_threshold
+102,train_00102.jpg,69,tree poppy,test,3425,image_05296.jpg,0.90,,score_threshold
+163,train_00163.jpg,69,tree poppy,val,691,image_05303.jpg,0.90,,score_threshold
+193,train_00193.jpg,69,tree poppy,train,690,image_05330.jpg,0.90,,score_threshold
+222,train_00222.jpg,69,tree poppy,test,3414,image_05280.jpg,0.90,,score_threshold
+421,train_00421.jpg,69,tree poppy,val,697,image_05317.jpg,0.90,,score_threshold
+514,train_00514.jpg,69,tree poppy,test,3444,image_05324.jpg,0.90,,score_threshold
+599,train_00599.jpg,69,tree poppy,train,693,image_05333.jpg,0.90,,score_threshold
+706,train_00706.jpg,69,tree poppy,test,3442,image_05319.jpg,0.90,,score_threshold
+787,train_00787.jpg,69,tree poppy,test,3428,image_05299.jpg,0.90,,score_threshold
+913,train_00913.jpg,69,tree poppy,test,3419,image_05286.jpg,0.90,,score_threshold
+2931,train_02931.jpg,70,gazania,test,3496,image_04541.jpg,0.94,,score_threshold
+3850,train_03850.jpg,70,gazania,test,3487,image_04527.jpg,0.94,,score_threshold
+3868,train_03868.jpg,70,gazania,train,703,image_04507.jpg,0.94,,score_threshold
+3898,train_03898.jpg,70,gazania,test,3490,image_04531.jpg,0.94,,score_threshold
+4001,train_04001.jpg,70,gazania,test,3460,image_04486.jpg,0.94,,score_threshold
+4659,train_04659.jpg,70,gazania,train,700,image_04524.jpg,0.94,,score_threshold
+5578,train_05578.jpg,70,gazania,val,700,image_04534.jpg,0.94,,score_threshold
+57,train_00057.jpg,70,gazania,test,3479,image_04514.jpg,0.92,,score_threshold
+63,train_00063.jpg,70,gazania,test,3504,image_04549.jpg,0.92,,score_threshold
+634,train_00634.jpg,70,gazania,test,3466,image_04497.jpg,0.92,,score_threshold
+651,train_00651.jpg,70,gazania,test,3503,image_04548.jpg,0.92,,score_threshold
+985,train_00985.jpg,70,gazania,train,707,image_04488.jpg,0.92,,score_threshold
+447,train_00447.jpg,71,azalea,test,3547,image_03590.jpg,0.94,,score_threshold
+779,train_00779.jpg,71,azalea,test,3522,image_03556.jpg,0.94,,score_threshold
+1154,train_01154.jpg,71,azalea,test,3516,image_03549.jpg,0.94,,score_threshold
+1223,train_01223.jpg,71,azalea,test,3585,image_03636.jpg,0.94,,score_threshold
+1752,train_01752.jpg,71,azalea,test,3555,image_03599.jpg,0.94,,score_threshold
+2165,train_02165.jpg,71,azalea,test,3525,image_03559.jpg,0.94,,score_threshold
+2257,train_02257.jpg,71,azalea,test,3532,image_03571.jpg,0.94,,score_threshold
+2542,train_02542.jpg,71,azalea,test,3526,image_03560.jpg,0.94,,score_threshold
+2605,train_02605.jpg,71,azalea,test,3527,image_03562.jpg,0.94,,score_threshold
+2768,train_02768.jpg,71,azalea,test,3584,image_03635.jpg,0.94,,score_threshold
+3442,train_03442.jpg,71,azalea,val,718,image_03600.jpg,0.94,,score_threshold
+4170,train_04170.jpg,71,azalea,train,715,image_03548.jpg,0.94,,score_threshold
+4376,train_04376.jpg,71,azalea,train,716,image_03555.jpg,0.94,,score_threshold
+4871,train_04871.jpg,71,azalea,test,3513,image_03545.jpg,0.94,,score_threshold
+5535,train_05535.jpg,71,azalea,test,3519,image_03552.jpg,0.94,,score_threshold
+3448,train_03448.jpg,72,water lily,train,725,image_00401.jpg,1.00,,score_threshold
+3578,train_03578.jpg,72,water lily,test,3674,image_00345.jpg,1.00,,score_threshold
+3997,train_03997.jpg,72,water lily,test,3696,image_00369.jpg,1.00,,score_threshold
+4408,train_04408.jpg,72,water lily,test,3740,image_00420.jpg,1.00,,score_threshold
+5257,train_05257.jpg,72,water lily,test,3667,image_00338.jpg,1.00,,score_threshold
+108,train_00108.jpg,72,water lily,train,724,image_00319.jpg,0.95,,score_threshold
+137,train_00137.jpg,72,water lily,test,3756,image_00437.jpg,0.95,,score_threshold
+212,train_00212.jpg,72,water lily,test,3642,image_00312.jpg,0.95,,score_threshold
+330,train_00330.jpg,72,water lily,test,3714,image_00391.jpg,0.95,,score_threshold
+343,train_00343.jpg,72,water lily,test,3745,image_00425.jpg,0.95,,score_threshold
+348,train_00348.jpg,72,water lily,test,3629,image_00298.jpg,0.95,,score_threshold
+755,train_00755.jpg,72,water lily,test,3700,image_00373.jpg,0.95,,score_threshold
+794,train_00794.jpg,72,water lily,test,3645,image_00315.jpg,0.95,,score_threshold
+821,train_00821.jpg,72,water lily,test,3654,image_00325.jpg,0.95,,score_threshold
+933,train_00933.jpg,72,water lily,test,3686,image_00357.jpg,0.95,,score_threshold
+971,train_00971.jpg,72,water lily,test,3701,image_00374.jpg,0.95,,score_threshold
+1086,train_01086.jpg,72,water lily,test,3748,image_00428.jpg,0.95,,score_threshold
+1091,train_01091.jpg,72,water lily,test,3707,image_00384.jpg,0.95,,score_threshold
+1098,train_01098.jpg,72,water lily,test,3663,image_00334.jpg,0.95,,score_threshold
+1229,train_01229.jpg,72,water lily,test,3742,image_00422.jpg,0.95,,score_threshold
+1257,train_01257.jpg,72,water lily,test,3713,image_00390.jpg,0.95,,score_threshold
+1270,train_01270.jpg,72,water lily,test,3644,image_00314.jpg,0.95,,score_threshold
+1322,train_01322.jpg,72,water lily,test,3733,image_00413.jpg,0.95,,score_threshold
+1388,train_01388.jpg,72,water lily,test,3630,image_00299.jpg,0.95,,score_threshold
+1454,train_01454.jpg,72,water lily,test,3681,image_00352.jpg,0.95,,score_threshold
+1489,train_01489.jpg,72,water lily,test,3677,image_00348.jpg,0.95,,score_threshold
+1764,train_01764.jpg,72,water lily,test,3728,image_00407.jpg,0.95,,score_threshold
+2043,train_02043.jpg,72,water lily,test,3597,image_00261.jpg,0.95,,score_threshold
+2050,train_02050.jpg,72,water lily,train,726,image_00297.jpg,0.95,,score_threshold
+2106,train_02106.jpg,72,water lily,test,3691,image_00362.jpg,0.95,,score_threshold
+2134,train_02134.jpg,72,water lily,test,3592,image_00256.jpg,0.95,,score_threshold
+232,train_00232.jpg,73,rose,test,3880,image_01277.jpg,1.00,,score_threshold
+2362,train_02362.jpg,73,rose,test,3767,image_01148.jpg,1.00,,score_threshold
+3324,train_03324.jpg,73,rose,test,3886,image_01283.jpg,1.00,,score_threshold
+3633,train_03633.jpg,73,rose,test,3864,image_01258.jpg,1.00,,score_threshold
+4366,train_04366.jpg,73,rose,test,3811,image_01198.jpg,1.00,,score_threshold
+5506,train_05506.jpg,73,rose,test,3774,image_01156.jpg,1.00,,score_threshold
+154,train_00154.jpg,73,rose,test,3895,image_01293.jpg,0.95,,score_threshold
+202,train_00202.jpg,73,rose,test,3900,image_01299.jpg,0.95,,score_threshold
+228,train_00228.jpg,73,rose,test,3910,image_01310.jpg,0.95,,score_threshold
+347,train_00347.jpg,73,rose,test,3822,image_01209.jpg,0.95,,score_threshold
+404,train_00404.jpg,73,rose,test,3830,image_01219.jpg,0.95,,score_threshold
+462,train_00462.jpg,73,rose,test,3855,image_01247.jpg,0.95,,score_threshold
+520,train_00520.jpg,73,rose,test,3840,image_01230.jpg,0.95,,score_threshold
+607,train_00607.jpg,73,rose,test,3809,image_01195.jpg,0.95,,score_threshold
+757,train_00757.jpg,73,rose,test,3820,image_01207.jpg,0.95,,score_threshold
+791,train_00791.jpg,73,rose,test,3863,image_01257.jpg,0.95,,score_threshold
+1052,train_01052.jpg,73,rose,test,3902,image_01301.jpg,0.95,,score_threshold
+1094,train_01094.jpg,73,rose,test,3787,image_01171.jpg,0.95,,score_threshold
+1118,train_01118.jpg,73,rose,test,3846,image_01238.jpg,0.95,,score_threshold
+1589,train_01589.jpg,73,rose,test,3795,image_01180.jpg,0.95,,score_threshold
+1693,train_01693.jpg,73,rose,val,739,image_01162.jpg,0.95,,score_threshold
+1704,train_01704.jpg,73,rose,train,735,image_01285.jpg,0.95,,score_threshold
+1739,train_01739.jpg,73,rose,test,3776,image_01158.jpg,0.95,,score_threshold
+1779,train_01779.jpg,73,rose,test,3838,image_01228.jpg,0.95,,score_threshold
+2101,train_02101.jpg,73,rose,test,3818,image_01205.jpg,0.95,,score_threshold
+2139,train_02139.jpg,73,rose,test,3842,image_01232.jpg,0.95,,score_threshold
+2299,train_02299.jpg,73,rose,test,3857,image_01249.jpg,0.95,,score_threshold
+25,train_00025.jpg,74,thorn apple,test,3988,image_02153.jpg,0.90,,score_threshold
+270,train_00270.jpg,74,thorn apple,test,3960,image_02122.jpg,0.90,,score_threshold
+349,train_00349.jpg,74,thorn apple,test,3924,image_02082.jpg,0.90,,score_threshold
+374,train_00374.jpg,74,thorn apple,test,3947,image_02108.jpg,0.90,,score_threshold
+469,train_00469.jpg,74,thorn apple,test,3918,image_02073.jpg,0.90,,score_threshold
+585,train_00585.jpg,74,thorn apple,test,3956,image_02118.jpg,0.90,,score_threshold
+696,train_00696.jpg,74,thorn apple,train,747,image_02184.jpg,0.90,,score_threshold
+885,train_00885.jpg,74,thorn apple,train,749,image_02081.jpg,0.90,,score_threshold
+901,train_00901.jpg,74,thorn apple,test,4013,image_02188.jpg,0.90,,score_threshold
+916,train_00916.jpg,74,thorn apple,test,3989,image_02154.jpg,0.90,,score_threshold
+1054,train_01054.jpg,74,thorn apple,val,745,image_02144.jpg,0.90,,score_threshold
+1237,train_01237.jpg,74,thorn apple,test,3981,image_02145.jpg,0.90,,score_threshold
+1255,train_01255.jpg,74,thorn apple,test,3940,image_02101.jpg,0.90,,score_threshold
+1301,train_01301.jpg,74,thorn apple,test,3932,image_02091.jpg,0.90,,score_threshold
+1318,train_01318.jpg,74,thorn apple,test,3958,image_02120.jpg,0.90,,score_threshold
+1412,train_01412.jpg,74,thorn apple,test,3942,image_02103.jpg,0.90,,score_threshold
+1414,train_01414.jpg,74,thorn apple,test,3931,image_02090.jpg,0.90,,score_threshold
+1520,train_01520.jpg,74,thorn apple,test,4003,image_02173.jpg,0.90,,score_threshold
+1526,train_01526.jpg,74,thorn apple,val,742,image_02159.jpg,0.90,,score_threshold
+3256,train_03256.jpg,75,morning glory,test,4063,image_02508.jpg,0.95,,score_threshold
+3816,train_03816.jpg,75,morning glory,test,4085,image_02535.jpg,0.95,,score_threshold
+3964,train_03964.jpg,75,morning glory,test,4024,image_02457.jpg,0.95,,score_threshold
+337,train_00337.jpg,75,morning glory,test,4036,image_02474.jpg,0.94,,score_threshold
+370,train_00370.jpg,75,morning glory,test,4075,image_02525.jpg,0.94,,score_threshold
+845,train_00845.jpg,75,morning glory,train,751,image_02519.jpg,0.94,,score_threshold
+1186,train_01186.jpg,75,morning glory,test,4016,image_02448.jpg,0.94,,score_threshold
+1240,train_01240.jpg,75,morning glory,val,756,image_02514.jpg,0.94,,score_threshold
+1541,train_01541.jpg,75,morning glory,val,757,image_02461.jpg,0.94,,score_threshold
+1665,train_01665.jpg,75,morning glory,test,4083,image_02533.jpg,0.94,,score_threshold
+2366,train_02366.jpg,75,morning glory,test,4069,image_02516.jpg,0.94,,score_threshold
+2949,train_02949.jpg,75,morning glory,test,4033,image_02470.jpg,0.94,,score_threshold
+2957,train_02957.jpg,75,morning glory,test,4028,image_02463.jpg,0.94,,score_threshold
+3178,train_03178.jpg,75,morning glory,train,750,image_02458.jpg,0.94,,score_threshold
+3250,train_03250.jpg,75,morning glory,test,4081,image_02531.jpg,0.94,,score_threshold
+3347,train_03347.jpg,75,morning glory,test,4044,image_02484.jpg,0.94,,score_threshold
+3700,train_03700.jpg,75,morning glory,test,4055,image_02497.jpg,0.94,,score_threshold
+351,train_00351.jpg,76,passion flower,test,4239,image_00153.jpg,1.00,,score_threshold
+1761,train_01761.jpg,76,passion flower,test,4126,image_00029.jpg,1.00,,score_threshold
+1833,train_01833.jpg,76,passion flower,test,4165,image_00071.jpg,1.00,,score_threshold
+2211,train_02211.jpg,76,passion flower,test,4287,image_00204.jpg,1.00,,score_threshold
+3856,train_03856.jpg,76,passion flower,test,4264,image_00180.jpg,1.00,,score_threshold
+62,train_00062.jpg,76,passion flower,test,4127,image_00030.jpg,0.95,,score_threshold
+303,train_00303.jpg,76,passion flower,test,4253,image_00167.jpg,0.95,,score_threshold
+375,train_00375.jpg,76,passion flower,test,4200,image_00110.jpg,0.95,,score_threshold
+417,train_00417.jpg,76,passion flower,test,4162,image_00068.jpg,0.95,,score_threshold
+490,train_00490.jpg,76,passion flower,test,4241,image_00155.jpg,0.95,,score_threshold
+674,train_00674.jpg,76,passion flower,test,4148,image_00053.jpg,0.95,,score_threshold
+896,train_00896.jpg,76,passion flower,test,4101,image_00001.jpg,0.95,,score_threshold
+1015,train_01015.jpg,76,passion flower,test,4217,image_00130.jpg,0.95,,score_threshold
+1017,train_01017.jpg,76,passion flower,test,4272,image_00188.jpg,0.95,,score_threshold
+1027,train_01027.jpg,76,passion flower,test,4280,image_00196.jpg,0.95,,score_threshold
+1233,train_01233.jpg,76,passion flower,train,762,image_00144.jpg,0.95,,score_threshold
+1340,train_01340.jpg,76,passion flower,val,762,image_00212.jpg,0.95,,score_threshold
+1365,train_01365.jpg,76,passion flower,test,4313,image_00233.jpg,0.95,,score_threshold
+1396,train_01396.jpg,76,passion flower,train,768,image_00200.jpg,0.95,,score_threshold
+1490,train_01490.jpg,76,passion flower,test,4164,image_00070.jpg,0.95,,score_threshold
+1511,train_01511.jpg,76,passion flower,test,4122,image_00024.jpg,0.95,,score_threshold
+1574,train_01574.jpg,76,passion flower,test,4192,image_00102.jpg,0.95,,score_threshold
+1581,train_01581.jpg,76,passion flower,val,769,image_00055.jpg,0.95,,score_threshold
+1631,train_01631.jpg,76,passion flower,test,4158,image_00064.jpg,0.95,,score_threshold
+1675,train_01675.jpg,76,passion flower,test,4163,image_00069.jpg,0.95,,score_threshold
+1687,train_01687.jpg,76,passion flower,test,4244,image_00158.jpg,0.95,,score_threshold
+1709,train_01709.jpg,76,passion flower,test,4215,image_00128.jpg,0.95,,score_threshold
+1721,train_01721.jpg,76,passion flower,test,4123,image_00025.jpg,0.95,,score_threshold
+2077,train_02077.jpg,76,passion flower,test,4309,image_00229.jpg,0.95,,score_threshold
+2083,train_02083.jpg,76,passion flower,test,4318,image_00238.jpg,0.95,,score_threshold
+2394,train_02394.jpg,76,passion flower,test,4149,image_00054.jpg,0.95,,score_threshold
+2414,train_02414.jpg,76,passion flower,test,4296,image_00214.jpg,0.95,,score_threshold
+2456,train_02456.jpg,76,passion flower,test,4291,image_00208.jpg,0.95,,score_threshold
+2534,train_02534.jpg,76,passion flower,test,4301,image_00220.jpg,0.95,,score_threshold
+2543,train_02543.jpg,76,passion flower,test,4109,image_00009.jpg,0.95,,score_threshold
+2579,train_02579.jpg,76,passion flower,val,761,image_00038.jpg,0.95,,score_threshold
+2734,train_02734.jpg,76,passion flower,test,4180,image_00089.jpg,0.95,,score_threshold
+2780,train_02780.jpg,76,passion flower,test,4113,image_00013.jpg,0.95,,score_threshold
+2788,train_02788.jpg,76,passion flower,test,4235,image_00149.jpg,0.95,,score_threshold
+2962,train_02962.jpg,76,passion flower,test,4159,image_00065.jpg,0.95,,score_threshold
+109,train_00109.jpg,77,lotus,test,4431,image_01944.jpg,1.00,,score_threshold
+689,train_00689.jpg,77,lotus,val,774,image_01937.jpg,1.00,,score_threshold
+1846,train_01846.jpg,77,lotus,test,4397,image_01901.jpg,1.00,,score_threshold
+2071,train_02071.jpg,77,lotus,test,4423,image_01933.jpg,1.00,,score_threshold
+2111,train_02111.jpg,77,lotus,test,4432,image_01945.jpg,1.00,,score_threshold
+2364,train_02364.jpg,77,lotus,test,4379,image_01881.jpg,1.00,,score_threshold
+3307,train_03307.jpg,77,lotus,test,4374,image_01876.jpg,1.00,,score_threshold
+3308,train_03308.jpg,77,lotus,test,4430,image_01943.jpg,1.00,,score_threshold
+3520,train_03520.jpg,77,lotus,test,4406,image_01912.jpg,1.00,,score_threshold
+3583,train_03583.jpg,77,lotus,test,4375,image_01877.jpg,1.00,,score_threshold
+4478,train_04478.jpg,77,lotus,test,4356,image_01857.jpg,1.00,,score_threshold
+5925,train_05925.jpg,77,lotus,test,4350,image_01849.jpg,1.00,,score_threshold
+6516,train_06516.jpg,77,lotus,test,4441,image_01955.jpg,1.00,,score_threshold
+16,train_00016.jpg,77,lotus,test,4444,image_01958.jpg,0.95,,score_threshold
+269,train_00269.jpg,77,lotus,test,4352,image_01851.jpg,0.95,,score_threshold
+286,train_00286.jpg,77,lotus,train,775,image_01932.jpg,0.95,,score_threshold
+427,train_00427.jpg,77,lotus,test,4390,image_01893.jpg,0.95,,score_threshold
+428,train_00428.jpg,77,lotus,test,4383,image_01885.jpg,0.95,,score_threshold
+631,train_00631.jpg,77,lotus,train,777,image_01832.jpg,0.95,,score_threshold
+656,train_00656.jpg,77,lotus,test,4348,image_01846.jpg,0.95,,score_threshold
+705,train_00705.jpg,77,lotus,test,4433,image_01946.jpg,0.95,,score_threshold
+756,train_00756.jpg,77,lotus,test,4448,image_01962.jpg,0.95,,score_threshold
+941,train_00941.jpg,78,toad lily,train,783,image_06700.jpg,0.94,,score_threshold
+5449,train_05449.jpg,78,toad lily,train,787,image_06710.jpg,0.94,,score_threshold
+174,train_00174.jpg,78,toad lily,test,4454,image_06706.jpg,0.92,,score_threshold
+310,train_00310.jpg,78,toad lily,test,4459,image_06720.jpg,0.92,,score_threshold
+771,train_00771.jpg,78,toad lily,val,783,image_06724.jpg,0.92,,score_threshold
+853,train_00853.jpg,78,toad lily,test,4463,image_06725.jpg,0.92,,score_threshold
+1132,train_01132.jpg,78,toad lily,train,780,image_06715.jpg,0.92,,score_threshold
+4427,train_04427.jpg,79,anthurium,test,4490,image_01991.jpg,1.00,,score_threshold
+578,train_00578.jpg,79,anthurium,test,4523,image_02033.jpg,0.95,,score_threshold
+642,train_00642.jpg,79,anthurium,val,795,image_01988.jpg,0.95,,score_threshold
+902,train_00902.jpg,79,anthurium,test,4538,image_02048.jpg,0.95,,score_threshold
+2036,train_02036.jpg,79,anthurium,test,4529,image_02039.jpg,0.95,,score_threshold
+2526,train_02526.jpg,79,anthurium,test,4543,image_02053.jpg,0.95,,score_threshold
+2972,train_02972.jpg,79,anthurium,test,4507,image_02015.jpg,0.95,,score_threshold
+3117,train_03117.jpg,79,anthurium,test,4524,image_02034.jpg,0.95,,score_threshold
+3313,train_03313.jpg,79,anthurium,test,4547,image_02059.jpg,0.95,,score_threshold
+3352,train_03352.jpg,79,anthurium,test,4485,image_01983.jpg,0.95,,score_threshold
+3503,train_03503.jpg,79,anthurium,test,4526,image_02036.jpg,0.95,,score_threshold
+3592,train_03592.jpg,79,anthurium,train,792,image_01987.jpg,0.95,,score_threshold
+3769,train_03769.jpg,79,anthurium,test,4470,image_01964.jpg,0.95,,score_threshold
+3931,train_03931.jpg,79,anthurium,test,4476,image_01971.jpg,0.95,,score_threshold
+4076,train_04076.jpg,79,anthurium,test,4488,image_01986.jpg,0.95,,score_threshold
+4098,train_04098.jpg,79,anthurium,test,4553,image_02067.jpg,0.95,,score_threshold
+4294,train_04294.jpg,79,anthurium,test,4506,image_02013.jpg,0.95,,score_threshold
+155,train_00155.jpg,80,frangipani,test,4597,image_00827.jpg,0.95,,score_threshold
+414,train_00414.jpg,80,frangipani,test,4581,image_00810.jpg,0.95,,score_threshold
+538,train_00538.jpg,80,frangipani,test,4688,image_00933.jpg,0.95,,score_threshold
+542,train_00542.jpg,80,frangipani,test,4571,image_00799.jpg,0.95,,score_threshold
+1439,train_01439.jpg,80,frangipani,test,4671,image_00914.jpg,0.95,,score_threshold
+1790,train_01790.jpg,80,frangipani,test,4579,image_00808.jpg,0.95,,score_threshold
+2297,train_02297.jpg,80,frangipani,test,4700,image_00946.jpg,0.95,,score_threshold
+2505,train_02505.jpg,80,frangipani,test,4556,image_00782.jpg,0.95,,score_threshold
+2604,train_02604.jpg,80,frangipani,test,4567,image_00793.jpg,0.95,,score_threshold
+2811,train_02811.jpg,80,frangipani,test,4557,image_00783.jpg,0.95,,score_threshold
+3070,train_03070.jpg,80,frangipani,test,4607,image_00838.jpg,0.95,,score_threshold
+3129,train_03129.jpg,80,frangipani,val,804,image_00795.jpg,0.95,,score_threshold
+3649,train_03649.jpg,80,frangipani,val,809,image_00874.jpg,0.95,,score_threshold
+3815,train_03815.jpg,80,frangipani,test,4584,image_00813.jpg,0.95,,score_threshold
+4087,train_04087.jpg,80,frangipani,test,4589,image_00818.jpg,0.95,,score_threshold
+4183,train_04183.jpg,80,frangipani,val,806,image_00794.jpg,0.95,,score_threshold
+4560,train_04560.jpg,80,frangipani,train,805,image_00921.jpg,0.95,,score_threshold
+5439,train_05439.jpg,80,frangipani,test,4586,image_00815.jpg,0.95,,score_threshold
+5776,train_05776.jpg,80,frangipani,test,4612,image_00845.jpg,0.95,,score_threshold
+51,train_00051.jpg,80,frangipani,test,4577,image_00806.jpg,0.94,,score_threshold
+188,train_00188.jpg,80,frangipani,test,4598,image_00828.jpg,0.94,,score_threshold
+293,train_00293.jpg,80,frangipani,test,4661,image_00901.jpg,0.94,,score_threshold
+346,train_00346.jpg,80,frangipani,test,4684,image_00929.jpg,0.94,,score_threshold
+581,train_00581.jpg,80,frangipani,test,4570,image_00798.jpg,0.94,,score_threshold
+588,train_00588.jpg,80,frangipani,test,4682,image_00927.jpg,0.94,,score_threshold
+1001,train_01001.jpg,80,frangipani,test,4600,image_00830.jpg,0.94,,score_threshold
+1137,train_01137.jpg,80,frangipani,test,4629,image_00863.jpg,0.94,,score_threshold
+5314,train_05314.jpg,81,clematis,test,4709,image_01593.jpg,0.95,,score_threshold
+259,train_00259.jpg,81,clematis,test,4770,image_01668.jpg,0.94,,score_threshold
+1120,train_01120.jpg,81,clematis,val,811,image_01618.jpg,0.94,,score_threshold
+1567,train_01567.jpg,81,clematis,test,4733,image_01621.jpg,0.94,,score_threshold
+1697,train_01697.jpg,81,clematis,test,4744,image_01633.jpg,0.94,,score_threshold
+2006,train_02006.jpg,81,clematis,test,4778,image_01676.jpg,0.94,,score_threshold
+2076,train_02076.jpg,81,clematis,test,4724,image_01610.jpg,0.94,,score_threshold
+2466,train_02466.jpg,81,clematis,test,4747,image_01636.jpg,0.94,,score_threshold
+2746,train_02746.jpg,81,clematis,val,818,image_01644.jpg,0.94,,score_threshold
+2873,train_02873.jpg,81,clematis,test,4704,image_01588.jpg,0.94,,score_threshold
+3977,train_03977.jpg,81,clematis,train,811,image_01691.jpg,0.94,,score_threshold
+4269,train_04269.jpg,81,clematis,val,816,image_01683.jpg,0.94,,score_threshold
+4613,train_04613.jpg,81,clematis,test,4772,image_01670.jpg,0.94,,score_threshold
+4741,train_04741.jpg,81,clematis,test,4777,image_01675.jpg,0.94,,score_threshold
+5174,train_05174.jpg,81,clematis,test,4720,image_01605.jpg,0.94,,score_threshold
+5283,train_05283.jpg,81,clematis,test,4756,image_01650.jpg,0.94,,score_threshold
+5568,train_05568.jpg,81,clematis,test,4741,image_01630.jpg,0.94,,score_threshold
+5765,train_05765.jpg,81,clematis,test,4785,image_01684.jpg,0.94,,score_threshold
+3272,train_03272.jpg,82,hibiscus,val,827,image_01776.jpg,1.00,,score_threshold
+4556,train_04556.jpg,82,hibiscus,train,822,image_01715.jpg,1.00,,score_threshold
+110,train_00110.jpg,82,hibiscus,test,4866,image_01782.jpg,0.95,,score_threshold
+987,train_00987.jpg,82,hibiscus,test,4877,image_01795.jpg,0.95,,score_threshold
+1286,train_01286.jpg,82,hibiscus,test,4869,image_01786.jpg,0.95,,score_threshold
+1295,train_01295.jpg,82,hibiscus,test,4802,image_01706.jpg,0.95,,score_threshold
+1296,train_01296.jpg,82,hibiscus,val,826,image_01789.jpg,0.95,,score_threshold
+1828,train_01828.jpg,82,hibiscus,test,4894,image_01814.jpg,0.95,,score_threshold
+1968,train_01968.jpg,82,hibiscus,test,4893,image_01813.jpg,0.95,,score_threshold
+2008,train_02008.jpg,82,hibiscus,test,4833,image_01740.jpg,0.95,,score_threshold
+2044,train_02044.jpg,82,hibiscus,train,821,image_01785.jpg,0.95,,score_threshold
+2158,train_02158.jpg,82,hibiscus,test,4853,image_01766.jpg,0.95,,score_threshold
+2188,train_02188.jpg,82,hibiscus,test,4793,image_01696.jpg,0.95,,score_threshold
+2232,train_02232.jpg,82,hibiscus,test,4832,image_01739.jpg,0.95,,score_threshold
+2262,train_02262.jpg,82,hibiscus,test,4887,image_01807.jpg,0.95,,score_threshold
+2294,train_02294.jpg,82,hibiscus,test,4842,image_01752.jpg,0.95,,score_threshold
+2741,train_02741.jpg,82,hibiscus,test,4900,image_01823.jpg,0.95,,score_threshold
+2790,train_02790.jpg,82,hibiscus,train,820,image_01705.jpg,0.95,,score_threshold
+2843,train_02843.jpg,82,hibiscus,test,4902,image_01825.jpg,0.95,,score_threshold
+2975,train_02975.jpg,82,hibiscus,test,4857,image_01770.jpg,0.95,,score_threshold
+2977,train_02977.jpg,82,hibiscus,test,4808,image_01712.jpg,0.95,,score_threshold
+392,train_00392.jpg,83,columbine,test,4967,image_02636.jpg,0.94,,score_threshold
+1668,train_01668.jpg,83,columbine,test,4935,image_02594.jpg,0.94,,score_threshold
+3596,train_03596.jpg,83,columbine,test,4906,image_02556.jpg,0.94,,score_threshold
+3682,train_03682.jpg,83,columbine,test,4963,image_02629.jpg,0.94,,score_threshold
+4163,train_04163.jpg,83,columbine,test,4912,image_02563.jpg,0.94,,score_threshold
+4788,train_04788.jpg,83,columbine,val,835,image_02581.jpg,0.94,,score_threshold
+5345,train_05345.jpg,83,columbine,train,838,image_02614.jpg,0.94,,score_threshold
+5404,train_05404.jpg,83,columbine,test,4954,image_02620.jpg,0.94,,score_threshold
+5502,train_05502.jpg,83,columbine,test,4920,image_02575.jpg,0.94,,score_threshold
+5719,train_05719.jpg,83,columbine,train,834,image_02573.jpg,0.94,,score_threshold
+5951,train_05951.jpg,83,columbine,test,4915,image_02568.jpg,0.94,,score_threshold
+6243,train_06243.jpg,83,columbine,test,4945,image_02610.jpg,0.94,,score_threshold
+53,train_00053.jpg,83,columbine,train,835,image_02600.jpg,0.92,,score_threshold
+220,train_00220.jpg,83,columbine,train,831,image_02609.jpg,0.92,,score_threshold
+3695,train_03695.jpg,84,desert-rose,test,5001,image_04815.jpg,0.92,,score_threshold
+129,train_00129.jpg,84,desert-rose,test,5006,image_04821.jpg,0.90,,score_threshold
+251,train_00251.jpg,84,desert-rose,test,4973,image_04775.jpg,0.90,,score_threshold
+655,train_00655.jpg,84,desert-rose,val,846,image_04767.jpg,0.90,,score_threshold
+714,train_00714.jpg,84,desert-rose,val,849,image_04774.jpg,0.90,,score_threshold
+748,train_00748.jpg,84,desert-rose,test,4990,image_04801.jpg,0.90,,score_threshold
+1081,train_01081.jpg,84,desert-rose,train,847,image_04770.jpg,0.90,,score_threshold
+1084,train_01084.jpg,84,desert-rose,test,4978,image_04786.jpg,0.90,,score_threshold
+1123,train_01123.jpg,84,desert-rose,val,840,image_04782.jpg,0.90,,score_threshold
+1171,train_01171.jpg,84,desert-rose,train,841,image_04827.jpg,0.90,,score_threshold
+20,train_00020.jpg,85,tree mallow,test,5049,image_02918.jpg,0.90,,score_threshold
+113,train_00113.jpg,85,tree mallow,test,5014,image_02864.jpg,0.90,,score_threshold
+353,train_00353.jpg,85,tree mallow,train,859,image_02879.jpg,0.90,,score_threshold
+681,train_00681.jpg,85,tree mallow,test,5026,image_02883.jpg,0.90,,score_threshold
+1029,train_01029.jpg,85,tree mallow,test,5048,image_02917.jpg,0.90,,score_threshold
+1525,train_01525.jpg,85,tree mallow,test,5020,image_02872.jpg,0.90,,score_threshold
+1558,train_01558.jpg,85,tree mallow,test,5031,image_02890.jpg,0.90,,score_threshold
+2066,train_02066.jpg,85,tree mallow,test,5044,image_02907.jpg,0.90,,score_threshold
+2233,train_02233.jpg,85,tree mallow,val,853,image_02909.jpg,0.90,,score_threshold
+6197,train_06197.jpg,86,magnolia,val,864,image_05507.jpg,0.95,,score_threshold
+117,train_00117.jpg,86,magnolia,train,862,image_05517.jpg,0.94,,score_threshold
+1268,train_01268.jpg,86,magnolia,test,5091,image_05520.jpg,0.94,,score_threshold
+1626,train_01626.jpg,86,magnolia,test,5085,image_05512.jpg,0.94,,score_threshold
+2027,train_02027.jpg,86,magnolia,train,861,image_05498.jpg,0.94,,score_threshold
+3371,train_03371.jpg,86,magnolia,test,5067,image_05486.jpg,0.94,,score_threshold
+3474,train_03474.jpg,86,magnolia,test,5078,image_05499.jpg,0.94,,score_threshold
+3638,train_03638.jpg,86,magnolia,test,5081,image_05503.jpg,0.94,,score_threshold
+3663,train_03663.jpg,86,magnolia,test,5057,image_05470.jpg,0.94,,score_threshold
+3705,train_03705.jpg,86,magnolia,train,865,image_05491.jpg,0.94,,score_threshold
+46,train_00046.jpg,87,cyclamen,test,5170,image_00532.jpg,0.94,,score_threshold
+832,train_00832.jpg,87,cyclamen,test,5124,image_00477.jpg,0.94,,score_threshold
+1103,train_01103.jpg,87,cyclamen,test,5212,image_00582.jpg,0.94,,score_threshold
+2100,train_02100.jpg,87,cyclamen,test,5203,image_00571.jpg,0.94,,score_threshold
+2272,train_02272.jpg,87,cyclamen,test,5180,image_00545.jpg,0.94,,score_threshold
+2282,train_02282.jpg,87,cyclamen,test,5193,image_00559.jpg,0.94,,score_threshold
+3278,train_03278.jpg,87,cyclamen,test,5133,image_00489.jpg,0.94,,score_threshold
+142,train_00142.jpg,87,cyclamen,test,5117,image_00470.jpg,0.92,,score_threshold
+168,train_00168.jpg,87,cyclamen,test,5191,image_00557.jpg,0.92,,score_threshold
+181,train_00181.jpg,87,cyclamen,test,5152,image_00511.jpg,0.92,,score_threshold
+198,train_00198.jpg,87,cyclamen,test,5205,image_00573.jpg,0.92,,score_threshold
+504,train_00504.jpg,87,cyclamen,test,5121,image_00474.jpg,0.92,,score_threshold
+726,train_00726.jpg,87,cyclamen,test,5103,image_00455.jpg,0.92,,score_threshold
+1072,train_01072.jpg,87,cyclamen,val,878,image_00543.jpg,0.92,,score_threshold
+1203,train_01203.jpg,87,cyclamen,test,5215,image_00585.jpg,0.92,,score_threshold
+1258,train_01258.jpg,87,cyclamen,test,5122,image_00475.jpg,0.92,,score_threshold
+1799,train_01799.jpg,87,cyclamen,test,5177,image_00541.jpg,0.92,,score_threshold
+1913,train_01913.jpg,87,cyclamen,test,5202,image_00569.jpg,0.92,,score_threshold
+1940,train_01940.jpg,87,cyclamen,test,5157,image_00518.jpg,0.92,,score_threshold
+2033,train_02033.jpg,87,cyclamen,test,5131,image_00486.jpg,0.92,,score_threshold
+2073,train_02073.jpg,87,cyclamen,test,5106,image_00458.jpg,0.92,,score_threshold
+2176,train_02176.jpg,87,cyclamen,test,5186,image_00552.jpg,0.92,,score_threshold
+2524,train_02524.jpg,87,cyclamen,test,5126,image_00480.jpg,0.92,,score_threshold
+2716,train_02716.jpg,87,cyclamen,test,5200,image_00567.jpg,0.92,,score_threshold
+2835,train_02835.jpg,87,cyclamen,test,5113,image_00465.jpg,0.92,,score_threshold
+411,train_00411.jpg,88,watercress,test,5277,image_00650.jpg,0.20,null,min_per_class_fallback
+1288,train_01288.jpg,88,watercress,test,5245,image_00616.jpg,0.20,null,min_per_class_fallback
+6448,train_06448.jpg,88,watercress,train,887,image_00666.jpg,0.20,null,min_per_class_fallback
+86,train_00086.jpg,88,watercress,test,5299,image_00679.jpg,0.10,null,min_per_class_fallback
+140,train_00140.jpg,88,watercress,test,5292,image_00671.jpg,0.10,null,min_per_class_fallback
+2189,train_02189.jpg,89,canna lily,test,5433,image_04454.jpg,0.94,,score_threshold
+5727,train_05727.jpg,89,canna lily,test,5392,image_04401.jpg,0.94,,score_threshold
+3443,train_03443.jpg,89,canna lily,test,5452,image_04478.jpg,0.92,,score_threshold
+3971,train_03971.jpg,89,canna lily,test,5400,image_04412.jpg,0.92,,score_threshold
+4523,train_04523.jpg,89,canna lily,val,890,image_04408.jpg,0.92,,score_threshold
+255,train_00255.jpg,89,canna lily,test,5445,image_04470.jpg,0.90,,score_threshold
+463,train_00463.jpg,89,canna lily,val,893,image_04440.jpg,0.90,,score_threshold
+645,train_00645.jpg,89,canna lily,test,5411,image_04425.jpg,0.90,,score_threshold
+823,train_00823.jpg,89,canna lily,train,896,image_04480.jpg,0.90,,score_threshold
+959,train_00959.jpg,89,canna lily,test,5415,image_04431.jpg,0.90,,score_threshold
+1018,train_01018.jpg,89,canna lily,test,5443,image_04466.jpg,0.90,,score_threshold
+1174,train_01174.jpg,89,canna lily,test,5428,image_04447.jpg,0.90,,score_threshold
+1220,train_01220.jpg,89,canna lily,test,5404,image_04416.jpg,0.90,,score_threshold
+338,train_00338.jpg,90,hippeastrum,val,902,image_04875.jpg,0.90,,score_threshold
+454,train_00454.jpg,90,hippeastrum,test,5490,image_04880.jpg,0.90,,score_threshold
+479,train_00479.jpg,90,hippeastrum,test,5484,image_04872.jpg,0.90,,score_threshold
+556,train_00556.jpg,90,hippeastrum,test,5474,image_04861.jpg,0.90,,score_threshold
+679,train_00679.jpg,90,hippeastrum,val,904,image_04879.jpg,0.90,,score_threshold
+1055,train_01055.jpg,90,hippeastrum,test,5496,image_04887.jpg,0.90,,score_threshold
+1446,train_01446.jpg,90,hippeastrum,test,5478,image_04865.jpg,0.90,,score_threshold
+1599,train_01599.jpg,90,hippeastrum,test,5454,image_04832.jpg,0.90,,score_threshold
+1666,train_01666.jpg,90,hippeastrum,val,900,image_04868.jpg,0.90,,score_threshold
+1750,train_01750.jpg,90,hippeastrum,train,902,image_04836.jpg,0.90,,score_threshold
+1785,train_01785.jpg,90,hippeastrum,test,5498,image_04889.jpg,0.90,,score_threshold
+2405,train_02405.jpg,90,hippeastrum,test,5482,image_04870.jpg,0.90,,score_threshold
+262,train_00262.jpg,91,bee balm,test,5527,image_03055.jpg,0.94,,score_threshold
+622,train_00622.jpg,91,bee balm,test,5518,image_03041.jpg,0.94,,score_threshold
+1896,train_01896.jpg,91,bee balm,test,5544,image_03078.jpg,0.94,,score_threshold
+2601,train_02601.jpg,91,bee balm,val,915,image_03048.jpg,0.94,,score_threshold
+3110,train_03110.jpg,91,bee balm,val,912,image_03086.jpg,0.94,,score_threshold
+3171,train_03171.jpg,91,bee balm,val,913,image_03029.jpg,0.94,,score_threshold
+4881,train_04881.jpg,91,bee balm,test,5515,image_03037.jpg,0.94,,score_threshold
+241,train_00241.jpg,91,bee balm,val,916,image_03079.jpg,0.92,,score_threshold
+1743,train_01743.jpg,91,bee balm,train,919,image_03058.jpg,0.92,,score_threshold
+1909,train_01909.jpg,91,bee balm,test,5555,image_03092.jpg,0.92,,score_threshold
+1965,train_01965.jpg,91,bee balm,test,5545,image_03081.jpg,0.92,,score_threshold
+2872,train_02872.jpg,92,ball moss,val,922,image_08113.jpg,0.20,null,min_per_class_fallback
+3084,train_03084.jpg,92,ball moss,train,927,image_08112.jpg,0.20,null,min_per_class_fallback
+647,train_00647.jpg,92,ball moss,test,5578,image_07302.jpg,0.10,null,min_per_class_fallback
+1181,train_01181.jpg,92,ball moss,test,5575,image_06044.jpg,0.10,null,min_per_class_fallback
+2342,train_02342.jpg,92,ball moss,test,5565,image_06028.jpg,0.10,null,min_per_class_fallback
+1919,train_01919.jpg,93,foxglove,test,5605,image_07331.jpg,1.00,,score_threshold
+431,train_00431.jpg,93,foxglove,test,5671,image_07406.jpg,0.95,,score_threshold
+1085,train_01085.jpg,93,foxglove,val,933,image_07398.jpg,0.95,,score_threshold
+1250,train_01250.jpg,93,foxglove,test,5644,image_07376.jpg,0.95,,score_threshold
+1265,train_01265.jpg,93,foxglove,test,5602,image_07328.jpg,0.95,,score_threshold
+1838,train_01838.jpg,93,foxglove,val,932,image_07336.jpg,0.95,,score_threshold
+1935,train_01935.jpg,93,foxglove,test,5661,image_07395.jpg,0.95,,score_threshold
+2014,train_02014.jpg,93,foxglove,test,5610,image_07339.jpg,0.95,,score_threshold
+2325,train_02325.jpg,93,foxglove,test,5599,image_07323.jpg,0.95,,score_threshold
+2467,train_02467.jpg,93,foxglove,test,5711,image_07452.jpg,0.95,,score_threshold
+2530,train_02530.jpg,93,foxglove,test,5616,image_07345.jpg,0.95,,score_threshold
+2971,train_02971.jpg,93,foxglove,test,5708,image_07449.jpg,0.95,,score_threshold
+3281,train_03281.jpg,93,foxglove,test,5631,image_07362.jpg,0.95,,score_threshold
+3344,train_03344.jpg,93,foxglove,test,5629,image_07360.jpg,0.95,,score_threshold
+3618,train_03618.jpg,93,foxglove,test,5653,image_07385.jpg,0.95,,score_threshold
+3872,train_03872.jpg,93,foxglove,test,5689,image_07427.jpg,0.95,,score_threshold
+4020,train_04020.jpg,93,foxglove,test,5614,image_07343.jpg,0.95,,score_threshold
+4240,train_04240.jpg,93,foxglove,test,5603,image_07329.jpg,0.95,,score_threshold
+4980,train_04980.jpg,93,foxglove,test,5713,image_07455.jpg,0.95,,score_threshold
+5613,train_05613.jpg,93,foxglove,test,5699,image_07439.jpg,0.95,,score_threshold
+341,train_00341.jpg,93,foxglove,test,5716,image_07458.jpg,0.94,,score_threshold
+393,train_00393.jpg,93,foxglove,test,5690,image_07428.jpg,0.94,,score_threshold
+400,train_00400.jpg,93,foxglove,test,5657,image_07391.jpg,0.94,,score_threshold
+405,train_00405.jpg,93,foxglove,test,5612,image_07341.jpg,0.94,,score_threshold
+491,train_00491.jpg,93,foxglove,test,5640,image_07372.jpg,0.94,,score_threshold
+1024,train_01024.jpg,93,foxglove,test,5589,image_07312.jpg,0.94,,score_threshold
+1690,train_01690.jpg,94,bougainvillea,test,5725,image_07467.jpg,0.94,,score_threshold
+256,train_00256.jpg,94,bougainvillea,test,5727,image_07469.jpg,0.92,,score_threshold
+1221,train_01221.jpg,94,bougainvillea,test,5786,image_07540.jpg,0.92,,score_threshold
+1426,train_01426.jpg,94,bougainvillea,test,5825,image_07586.jpg,0.92,,score_threshold
+2163,train_02163.jpg,94,bougainvillea,test,5740,image_07484.jpg,0.92,,score_threshold
+2510,train_02510.jpg,94,bougainvillea,test,5775,image_07529.jpg,0.92,,score_threshold
+2879,train_02879.jpg,94,bougainvillea,test,5796,image_07552.jpg,0.92,,score_threshold
+3463,train_03463.jpg,94,bougainvillea,test,5741,image_07485.jpg,0.92,,score_threshold
+3843,train_03843.jpg,94,bougainvillea,test,5799,image_07555.jpg,0.92,,score_threshold
+3905,train_03905.jpg,94,bougainvillea,test,5780,image_07534.jpg,0.92,,score_threshold
+4046,train_04046.jpg,94,bougainvillea,test,5779,image_07533.jpg,0.92,,score_threshold
+4104,train_04104.jpg,94,bougainvillea,val,943,image_07494.jpg,0.92,,score_threshold
+4447,train_04447.jpg,94,bougainvillea,test,5754,image_07501.jpg,0.92,,score_threshold
+4907,train_04907.jpg,94,bougainvillea,test,5742,image_07486.jpg,0.92,,score_threshold
+5199,train_05199.jpg,94,bougainvillea,test,5768,image_07519.jpg,0.92,,score_threshold
+5299,train_05299.jpg,94,bougainvillea,test,5724,image_07466.jpg,0.92,,score_threshold
+6367,train_06367.jpg,94,bougainvillea,test,5826,image_07588.jpg,0.92,,score_threshold
+6483,train_06483.jpg,94,bougainvillea,test,5791,image_07545.jpg,0.92,,score_threshold
+98,train_00098.jpg,94,bougainvillea,test,5747,image_07492.jpg,0.90,,score_threshold
+416,train_00416.jpg,94,bougainvillea,test,5750,image_07497.jpg,0.90,,score_threshold
+124,train_00124.jpg,95,camellia,test,5864,image_07639.jpg,0.90,,score_threshold
+569,train_00569.jpg,95,camellia,test,5863,image_07636.jpg,0.90,,score_threshold
+763,train_00763.jpg,95,camellia,test,5887,image_07668.jpg,0.90,,score_threshold
+980,train_00980.jpg,95,camellia,val,951,image_07656.jpg,0.90,,score_threshold
+1421,train_01421.jpg,95,camellia,train,954,image_07619.jpg,0.90,,score_threshold
+1449,train_01449.jpg,95,camellia,test,5856,image_07626.jpg,0.90,,score_threshold
+1542,train_01542.jpg,95,camellia,test,5853,image_07622.jpg,0.90,,score_threshold
+1700,train_01700.jpg,95,camellia,test,5881,image_07661.jpg,0.90,,score_threshold
+1714,train_01714.jpg,95,camellia,train,957,image_07634.jpg,0.90,,score_threshold
+1816,train_01816.jpg,95,camellia,val,953,image_07637.jpg,0.90,,score_threshold
+1820,train_01820.jpg,95,camellia,test,5866,image_07641.jpg,0.90,,score_threshold
+2131,train_02131.jpg,95,camellia,test,5855,image_07625.jpg,0.90,,score_threshold
+2145,train_02145.jpg,95,camellia,test,5837,image_07602.jpg,0.90,,score_threshold
+2357,train_02357.jpg,95,camellia,test,5879,image_07659.jpg,0.90,,score_threshold
+2610,train_02610.jpg,95,camellia,test,5880,image_07660.jpg,0.90,,score_threshold
+4941,train_04941.jpg,96,mallow,test,5937,image_07735.jpg,0.90,,score_threshold
+814,train_00814.jpg,96,mallow,test,5919,image_07713.jpg,0.85,,min_per_class_fallback
+1944,train_01944.jpg,96,mallow,train,962,image_07708.jpg,0.85,,min_per_class_fallback
+4081,train_04081.jpg,96,mallow,test,5925,image_07720.jpg,0.85,,min_per_class_fallback
+5107,train_05107.jpg,96,mallow,test,5934,image_07730.jpg,0.85,,min_per_class_fallback
+1404,train_01404.jpg,97,mexican petunia,test,5960,image_07764.jpg,0.92,,score_threshold
+2535,train_02535.jpg,97,mexican petunia,test,5961,image_07765.jpg,0.92,,score_threshold
+3175,train_03175.jpg,97,mexican petunia,test,5962,image_07766.jpg,0.92,,score_threshold
+3544,train_03544.jpg,97,mexican petunia,val,973,image_07806.jpg,0.92,,score_threshold
+4932,train_04932.jpg,97,mexican petunia,test,5967,image_07773.jpg,0.92,,score_threshold
+4985,train_04985.jpg,97,mexican petunia,test,6005,image_07826.jpg,0.92,,score_threshold
+6061,train_06061.jpg,97,mexican petunia,test,6007,image_07829.jpg,0.92,,score_threshold
+1,train_00001.jpg,97,mexican petunia,test,5949,image_07751.jpg,0.90,,score_threshold
+161,train_00161.jpg,97,mexican petunia,train,971,image_07802.jpg,0.90,,score_threshold
+191,train_00191.jpg,97,mexican petunia,test,5990,image_07801.jpg,0.90,,score_threshold
+915,train_00915.jpg,97,mexican petunia,test,5988,image_07798.jpg,0.90,,score_threshold
+1060,train_01060.jpg,97,mexican petunia,test,6000,image_07816.jpg,0.90,,score_threshold
+1314,train_01314.jpg,97,mexican petunia,test,5987,image_07796.jpg,0.90,,score_threshold
+19,train_00019.jpg,98,bromelia,test,6015,image_07840.jpg,0.90,,score_threshold
+311,train_00311.jpg,98,bromelia,test,6020,image_07846.jpg,0.90,,score_threshold
+1362,train_01362.jpg,98,bromelia,test,6037,image_07873.jpg,0.90,,score_threshold
+1691,train_01691.jpg,98,bromelia,test,6030,image_07860.jpg,0.90,,score_threshold
+1786,train_01786.jpg,98,bromelia,train,982,image_07891.jpg,0.90,,score_threshold
+1931,train_01931.jpg,98,bromelia,train,986,image_07868.jpg,0.90,,score_threshold
+2258,train_02258.jpg,98,bromelia,test,6050,image_07889.jpg,0.90,,score_threshold
+2329,train_02329.jpg,98,bromelia,test,6038,image_07874.jpg,0.90,,score_threshold
+2560,train_02560.jpg,98,bromelia,test,6028,image_07858.jpg,0.90,,score_threshold
+2637,train_02637.jpg,98,bromelia,test,6027,image_07856.jpg,0.90,,score_threshold
+5276,train_05276.jpg,99,blanket flower,test,6063,image_07904.jpg,1.00,,score_threshold
+1573,train_01573.jpg,99,blanket flower,val,995,image_07917.jpg,0.95,,score_threshold
+1630,train_01630.jpg,99,blanket flower,test,6080,image_07938.jpg,0.95,,score_threshold
+1886,train_01886.jpg,99,blanket flower,test,6074,image_07925.jpg,0.95,,score_threshold
+2068,train_02068.jpg,99,blanket flower,val,998,image_07931.jpg,0.95,,score_threshold
+2265,train_02265.jpg,99,blanket flower,train,999,image_07941.jpg,0.95,,score_threshold
+2633,train_02633.jpg,99,blanket flower,test,6076,image_07929.jpg,0.95,,score_threshold
+3777,train_03777.jpg,99,blanket flower,test,6081,image_07939.jpg,0.95,,score_threshold
+253,train_00253.jpg,100,trumpet creeper,test,6113,image_07987.jpg,0.92,,score_threshold
+804,train_00804.jpg,100,trumpet creeper,test,6086,image_07947.jpg,0.92,,score_threshold
+1932,train_01932.jpg,100,trumpet creeper,train,1009,image_07983.jpg,0.92,,score_threshold
+1987,train_01987.jpg,100,trumpet creeper,train,1004,image_07963.jpg,0.92,,score_threshold
+3968,train_03968.jpg,100,trumpet creeper,val,1001,image_07989.jpg,0.92,,score_threshold
+39,train_00039.jpg,100,trumpet creeper,test,6108,image_07980.jpg,0.90,,score_threshold
+85,train_00085.jpg,100,trumpet creeper,test,6110,image_07982.jpg,0.90,,score_threshold
+609,train_00609.jpg,100,trumpet creeper,test,6119,image_07997.jpg,0.90,,score_threshold
+1000,train_01000.jpg,100,trumpet creeper,test,6106,image_07978.jpg,0.90,,score_threshold
+9,train_00009.jpg,101,blackberry lily,test,6129,image_08014.jpg,0.90,,score_threshold
+227,train_00227.jpg,101,blackberry lily,val,1012,image_08034.jpg,0.90,,score_threshold
+547,train_00547.jpg,101,blackberry lily,test,6136,image_08023.jpg,0.90,,score_threshold
+596,train_00596.jpg,101,blackberry lily,test,6123,image_08002.jpg,0.90,,score_threshold
+753,train_00753.jpg,101,blackberry lily,test,6141,image_08037.jpg,0.90,,score_threshold
+1163,train_01163.jpg,101,blackberry lily,test,6134,image_08021.jpg,0.90,,score_threshold
+1182,train_01182.jpg,101,blackberry lily,train,1010,image_08018.jpg,0.90,,score_threshold
+1953,train_01953.jpg,101,blackberry lily,train,1013,image_08007.jpg,0.90,,score_threshold
